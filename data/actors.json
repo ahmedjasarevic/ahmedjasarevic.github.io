@@ -1,5 +1,1126 @@
 [
   {
+    "title": "Instagram Highlights Scraper [Only $2💰] | Stories | No Login",
+    "slug": "instagram-highlights-guest-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/instagram-highlights-guest-scraper",
+    "description": "Scrape public Instagram highlights without login and active 24h stories (guest best effort; reliable with optional session cookie): media URLs, captions, hashtags, mentions, links, locations, music, covers and permanent downloads. Clean JSON at $2 per 1,000 results.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-c2ceIguWQmumKfGIo-6EQxh8TCrO-images_%289%29.jpg",
+    "category": "social_media",
+    "displayCategory": "Social Media",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 1,
+    "totalRuns": 59,
+    "lastModified": "2026-12-19T16:10:05.236Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Keepa Scraper — Amazon Price History, BSR, Buy Box & Deals",
+    "slug": "keepa-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/keepa-scraper",
+    "description": "Track Amazon prices, BSR, sales-rank history, Buy Box, sellers and Keepa deals from ASINs, links or searches across 11 marketplaces. No Keepa API key needed. Export clean rows as JSON or CSV.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-bNt9jbiSKrxEHt0ws-HLcRzhNZQz-unnamed_%281%29.png",
+    "category": "uncategorized",
+    "displayCategory": "E-commerce",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 1,
+    "totalRuns": 117,
+    "lastModified": "2026-12-19T15:50:17.596Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Meta Ads Library Scraper — Facebook & Instagram Competitor Ads",
+    "slug": "meta-ads-library-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/meta-ads-library-scraper",
+    "description": "From $0.11/1K results. Scrape Facebook and Instagram ads from the Meta Ad Library to monitor competitors: advertisers, ad copy, creatives, platforms and start dates. Export clean ads datasets as JSON/CSV via API.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-p4ACtjEXNv1xLdONG-s1zV806int-images_%2818%29.png",
+    "category": "uncategorized",
+    "displayCategory": "Other",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 13,
+    "totalRuns": 223,
+    "lastModified": "2026-12-19T15:27:41.945Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Beatport Charts Scraper — Top 100, BPM, Key & ISRC · $1/1K",
+    "slug": "beatport-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/beatport-scraper",
+    "description": "From $1/1K results. Scrape Beatport tracks, artists, releases and labels: Top 100 charts, BPM, musical key, Camelot notation, ISRC and prices. Search, charts and genre browse as clean JSON/CSV rows.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-EfoIE2xHYqmVrcIcP-alocdSfdvd-7f2798060d2e2a96bbf8bd2345cb5fd545de1ad9.jpeg",
+    "category": "ecommerce",
+    "displayCategory": "E-commerce",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 27,
+    "totalRuns": 2278,
+    "lastModified": "2026-12-19T15:26:23.297Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Facebook Group Posts Scraper 💰 $1.30/1k | No Login | Comments",
+    "slug": "facebook-group-posts-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/facebook-group-posts-scraper",
+    "description": "Scrape public Facebook group posts and comments without login or a browser: post text, authors, reactions, photos, Marketplace listings, and new-post monitoring. From $1.30/1k posts.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-1ZHK6WZOGds6R2d2b-hZDGn9gcHv-images.png",
+    "category": "uncategorized",
+    "displayCategory": "Other",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 1,
+    "totalRuns": 25,
+    "lastModified": "2026-12-19T15:12:34.468Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Idealo Scraper — Prices, Offers, History & EAN Lookup ·$2.50/1K",
+    "slug": "idealo-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/idealo-scraper",
+    "description": "From $2.50/1K results. Scrape idealo products across 6 countries: prices, shop offers, price history and EAN lookups. Export clean product rows and shop offers as JSON or CSV via API.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-yUuVlBzpzLL6slbPk-QYft2I4bB6-logo-idealo-computer-icons-symbol-portable-network-graphics-png-",
+    "category": "ecommerce",
+    "displayCategory": "E-commerce",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 60,
+    "totalRuns": 2330,
+    "lastModified": "2026-12-19T15:12:15.778Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Trustpilot Scraper — All Reviews & Replies, No Cap · $0.40/1K",
+    "slug": "trustpilot-reviews-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/trustpilot-reviews-scraper",
+    "description": "Trustpilot reviews scraper from $0.40/1K — full history past the 200-review web cap. HTTP-first with automatic WAF handling. Reviews, ratings, verified, replies, country; star, language and date filters; TrustScore and distribution included.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-B9akQCfli7WwGs9cS-wDvavKdjGj-TRST.L-5ada9c92.png",
+    "category": "lead_generation",
+    "displayCategory": "Lead Generation",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 163,
+    "lastModified": "2026-12-19T15:10:58.900Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Video to Text Transcriber — YouTube & Podcasts, SRT/VTT",
+    "slug": "video-audio-transcriber",
+    "url": "https://apify.com/ahmed_jasarevic/video-audio-transcriber",
+    "description": "Transcribe YouTube videos, podcasts, TikTok, Instagram, and audio URLs to text. Get timestamps, summaries, chapters, speaker labels, and SRT/VTT/TXT/DOCX exports. Captions-first with Whisper fallback for show notes, subtitles, research, and AI workflows.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-tbSRKNq1iA0wOgTzC-J2hqw3wuQ9-audio-video-transcriptions.webp",
+    "category": "uncategorized",
+    "displayCategory": "Other",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 1,
+    "totalRuns": 20,
+    "lastModified": "2026-12-19T15:09:18.043Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Unsplash Scraper — Photos, EXIF & Photographers, No API Key",
+    "slug": "unsplash-image-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/unsplash-image-scraper",
+    "description": "From $1.25/1K. Scrape Unsplash photos and illustrations by keyword, collection, topic, or photographer. Get 5 image sizes, attribution, likes, color, and BlurHash per row, plus optional EXIF, GPS, views, and downloads. No API key or browser.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-ZAkhax9DIYn6UGfW9-Y7dxXteNQi-images_%281%29.png",
+    "category": "uncategorized",
+    "displayCategory": "SEO & AI Tools",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 1,
+    "totalRuns": 10,
+    "lastModified": "2026-12-19T15:08:42.570Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Instagram Reels Scraper — Search, Keyword & Boolean · $0.6/1k",
+    "slug": "instagram-reels-search",
+    "url": "https://apify.com/ahmed_jasarevic/instagram-reels-search",
+    "description": "From $0.60/1K. Search public Instagram Reels by keyword, hashtag, or Boolean query and export play counts, likes, comments, captions, creators, music, and video links. No login or browser. Pay per result; filtered-out reels are free.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-AD0f0i2L6hCQK3N9J-ZTfYH32L9X-images.jpg",
+    "category": "uncategorized",
+    "displayCategory": "Other",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 1,
+    "totalRuns": 18,
+    "lastModified": "2026-12-19T14:59:34.091Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Linktree & Beacons Email Scraper — Creator Leads",
+    "slug": "linktree-beacons-bio-email-scraper-extract-leads",
+    "url": "https://apify.com/ahmed_jasarevic/linktree-beacons-bio-email-scraper-extract-leads",
+    "description": "Turn Linktree, Beacons and other public bio-link URLs into creator lead lists with emails, social handles and affiliate links. Paste profile URLs or browse by category and export normalized profile rows as JSON/CSV via API, built for influencer outreach and creator discovery.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-3t8Np6SkOtweErTgg-THR6FmMABC-Avatar-Symbol-Canopy.png",
+    "category": "lead_generation",
+    "displayCategory": "Lead Generation",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 318,
+    "totalRuns": 120914,
+    "lastModified": "2026-12-19T14:44:05.997Z",
+    "rating": 5,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Galaxus & Digitec Price Scraper — CHF Prices & History",
+    "slug": "galaxus-ch-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/galaxus-ch-scraper",
+    "description": "From $1/1K results. Scrape product prices and data from galaxus.ch and digitec.ch, Switzerland's largest online stores, via their internal GraphQL endpoints. Get CHF prices, ratings, review counts, specs, availability and recent price history per product.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-odiDYLGCB6BCKe1Y9-yvu2KavAIe-unnamed_%2816%29.png",
+    "category": "ecommerce",
+    "displayCategory": "E-commerce",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 13,
+    "totalRuns": 102,
+    "lastModified": "2026-12-19T10:18:51.971Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Freelancer Projects Scraper — Budgets, Bids & Client Leads",
+    "slug": "freelancer-jobs-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/freelancer-jobs-scraper",
+    "description": "From $3/1K results. Extract real-time Freelancer.com project listings as structured rows with budget (fixed/hourly), bidding metrics, skills, deadlines and client details. Filter by keyword, skill and budget for lead generation and market research. JSON/CSV via API.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-XxFiY0jUTcyIaKOuX-1c9WCVasyR-freelancer-icon.webp",
+    "category": "jobs",
+    "displayCategory": "Jobs",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 61,
+    "totalRuns": 695,
+    "lastModified": "2026-12-18T23:39:58.502Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Crexi CRE Scraper — Commercial Listings & Broker Leads",
+    "slug": "crexi-property-broker-data-scraper-pro",
+    "url": "https://apify.com/ahmed_jasarevic/crexi-property-broker-data-scraper-pro",
+    "description": "From $3.50/1K results. Extract Crexi commercial listings and broker records via the Crexi public search API: asking price, price per area, cap rate, NOI, property type, plus broker contacts and galleries. Built for CRE deal pipelines and broker lead datasets. JSON/CSV.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-5vaVcFMFnDyxcdtAU-MxB0p4rvmh-crexi.png",
+    "category": "real_estate",
+    "displayCategory": "Real Estate",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 74,
+    "totalRuns": 868,
+    "lastModified": "2026-12-18T23:39:06.691Z",
+    "rating": 5,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Glassdoor Reviews & Salaries Scraper — Jobs, All in One",
+    "slug": "glassdoor-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/glassdoor-scraper",
+    "description": "From $0.50/1K results. Glassdoor scraper covering company reviews, jobs, salaries, interviews and ratings in one run, with full pagination and separate datasets per data type. Structured JSON via Glassdoor's internal endpoints, no login. Built for employer research.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-YxOO9bQpUeVFZCZnO-EO54XrOor0-images_%286%29.png",
+    "category": "lead_generation",
+    "displayCategory": "Jobs",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 14,
+    "totalRuns": 499,
+    "lastModified": "2026-12-18T23:39:06.538Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Talabat Menus Scraper — Restaurants, Prices & Choice Trees",
+    "slug": "talabat-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/talabat-scraper",
+    "description": "From $0.50/1K results. Extract Talabat restaurants, menus and item prices across the UAE and 9 MENA countries via public Next.js endpoints: location/GPS, delivery fees, menu items and choice trees per restaurant. Built for food-delivery price monitoring and restaurant databases.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-ejbqaJ1Tw4ft2rHNU-407pNoEuiL-images_%288%29.png",
+    "category": "ecommerce",
+    "displayCategory": "E-commerce",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 11,
+    "totalRuns": 143,
+    "lastModified": "2026-12-18T23:39:06.537Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "PropertyFinder UAE Scraper — Listings, RERA & Agent Leads",
+    "slug": "propertyfinder-scraper-cheap-newest",
+    "url": "https://apify.com/ahmed_jasarevic/propertyfinder-scraper-cheap-newest",
+    "description": "From $0.85/1K results. Extract PropertyFinder.ae listings across all UAE emirates: prices, areas, rooms, coordinates, verification flags and listing dates, plus agent/broker contact emails, phones and WhatsApp numbers. Built for UAE property lead generation. JSON/CSV.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-RNxsNfSyNFk4IdxZh-v11bP9tE2Y-images_%283%29.png",
+    "category": "real_estate",
+    "displayCategory": "Real Estate",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 16,
+    "totalRuns": 471,
+    "lastModified": "2026-12-18T23:39:06.528Z",
+    "rating": 3.044236573534491,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Amazon Best Sellers Scraper — Ranks, Prices & Ratings",
+    "slug": "amazon-bestsellers-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/amazon-bestsellers-scraper",
+    "description": "From $2.50/1K results. Scrape Amazon best seller lists across 21 marketplaces: ranked products with prices, ratings, review counts, categories, ASINs and availability, including subcategory and department scans. Built for product research and trend spotting. JSON/CSV.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-Do453WelT2QTrC5aO-nJX801xy2c-images_%285%29.png",
+    "category": "ecommerce",
+    "displayCategory": "E-commerce",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 17,
+    "totalRuns": 339,
+    "lastModified": "2026-12-18T23:39:06.408Z",
+    "rating": 5,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Linktree Lead Scraper — Category Creator Search & Emails",
+    "slug": "linktree-advanced-lead-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/linktree-advanced-lead-scraper",
+    "description": "From $5/1K results. Discover Linktree creators by category and subcategory directories, not just pasted URLs: public emails, social links, regular and affiliate links, bios and verification status per profile. Built for outreach lists at scale. JSON/CSV via API.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-Zg2Ba6hxjHDB3ZMu1-HocgzvHyPp-dtR7qnTbQrNiSCmj7-actor-3t8Np6SkOtweErTgg-THR6FmMABC-Avatar-Symb",
+    "category": "lead_generation",
+    "displayCategory": "Lead Generation",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 27,
+    "totalRuns": 232,
+    "lastModified": "2026-12-18T23:38:51.225Z",
+    "rating": 5,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Skip Trace by Name — Phones, Emails & Address History",
+    "slug": "skip-trace-people-finder",
+    "url": "https://apify.com/ahmed_jasarevic/skip-trace-people-finder",
+    "description": "From $6/1K results. Find consolidated people records from a name, phone, email, address or lookup URL: phones, emails, current and previous addresses, aliases, age range, relatives and address history. Built for lawful contact research and tenant screening. JSON/CSV via API.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-4cwNhgjlNP4eWD7jd-260mBFVvy8-images_%2837%29.png",
+    "category": "lead_generation",
+    "displayCategory": "Lead Generation",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 231,
+    "totalRuns": 27989,
+    "lastModified": "2026-12-18T23:38:50.860Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Reddit Scraper Pro — Posts, Comments & Subreddit Search",
+    "slug": "reddit-scraper-pro",
+    "url": "https://apify.com/ahmed_jasarevic/reddit-scraper-pro",
+    "description": "From $1.30/1K results. Reddit scraper and unofficial Reddit API alternative: collect posts, comments and user data by subreddit, URL or keyword with scores, authors, timestamps, flair and media. Filter by engagement, no login required. JSON/CSV via API.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-ICXhds4TXZQsIvRFN-6Nl9ktjgIx-reddit.png",
+    "category": "social_media",
+    "displayCategory": "Social Media",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 30,
+    "totalRuns": 464,
+    "lastModified": "2026-12-18T23:38:50.860Z",
+    "rating": 4.999999999999999,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Bayut UAE Property Scraper — Dubai Prices & Agent Leads",
+    "slug": "bayut-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/bayut-scraper",
+    "description": "From $0.60/1K results. Scrape Bayut.com across UAE, Saudi Arabia, Qatar, Jordan and Oman: asking prices (AED), beds/baths, area, coordinates, off-plan status, developer and agency profiles. Built for Gulf real-estate research and price monitoring. JSON/CSV via API.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-3jkuNDtlKh6lPrHNW-U9LC5jf32z-images_%282%29.png",
+    "category": "real_estate",
+    "displayCategory": "Real Estate",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 25,
+    "totalRuns": 423,
+    "lastModified": "2026-12-18T23:38:50.770Z",
+    "rating": 5,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Yupoo Album Images Scraper — Bulk Photos & Catalogs",
+    "slug": "yupoo-image-downloader",
+    "url": "https://apify.com/ahmed_jasarevic/yupoo-image-downloader",
+    "description": "From $5/1K results. Download Yupoo album images at full resolution in bulk, with catalog extraction, thumbnails, dimensions and file sizes per image. Follows album pagination and linked catalogs for resellers building wholesale product photo libraries. JSON/CSV via API.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-Sx9AsDQtSA58a2dAA-gHBvMvegyf-uzKUJ4BEbuzxP2FGv-actor-UAYk0FDgVBjF8WoAz-LjhQ4bxoXF-logo1_558_%28",
+    "category": "automation",
+    "displayCategory": "E-commerce",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 113,
+    "totalRuns": 390,
+    "lastModified": "2026-12-18T23:38:50.764Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Coursera Catalog Scraper — Courses, Syllabi & Skills",
+    "slug": "coursera-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/coursera-scraper",
+    "description": "From $0.20/1K results. Scrape the Coursera catalogue over HTTP only, with no browser and no API key: courses, specializations, professional certificates and guided projects with syllabus modules, skills, difficulty, duration, ratings, reviews and pricing flags.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-gDrsYwfHbLs6U1cyc-xHFFc9muIm-images_%2814%29.png",
+    "category": "jobs",
+    "displayCategory": "Jobs",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 1,
+    "totalRuns": 74,
+    "lastModified": "2026-12-18T23:33:30.996Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "MyBuilder Tradespeople Scraper — UK Reviews & Leads",
+    "slug": "mybuilder-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/mybuilder-scraper",
+    "description": "From $2/1K results. Scrape UK tradespeople from MyBuilder by trade and city: electricians, plumbers, builders and more. Get business name, trade, location, star rating, review count, verified badges, services and profile URLs, with optional full-profile enrichment.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-FufT2xZ48e7umcAtv-uzl8EhGHhT-images_%2817%29.png",
+    "category": "lead_generation",
+    "displayCategory": "Lead Generation",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 82,
+    "lastModified": "2026-12-18T23:33:20.418Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "UK Companies House Scraper — Directors & SIC Codes",
+    "slug": "service-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/service-scraper",
+    "description": "From $3/1K results. Scrape UK Companies House data without an API key: company profiles with registration number, status and incorporation date, directors and officers, SIC codes, filing history, registered charges and persons with significant control.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-VQPAJc9PpIzLx1ETF-7KtwVrITpX-images_%284%29.jfif",
+    "category": "lead_generation",
+    "displayCategory": "Lead Generation",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 77,
+    "lastModified": "2026-12-18T23:33:19.796Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "2GIS Business Directory Scraper — RU & CIS Companies",
+    "slug": "2gis-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/2gis-scraper",
+    "description": "From $0.40/1K by record type. Extract business listings, reviews, jobs and real-estate data from 2GIS public website endpoints, with no API key required: company names, phones, ratings and locations across Russia, Kazakhstan, the CIS, Cyprus and the UAE.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-NUGLM8xayKYdg9jkq-xE1A6g5fM8-images_%2847%29.png",
+    "category": "lead_generation",
+    "displayCategory": "Lead Generation",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 45,
+    "lastModified": "2026-12-18T23:33:18.904Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "WhistleOut Plans Scraper — Phone & Broadband Prices",
+    "slug": "whistleout-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/whistleout-scraper",
+    "description": "From $1.50/1K results. Monitor cell phone plan and internet deal prices from WhistleOut.com with no official API required: one plan per row with carrier, plan name, monthly price, data allowance, speed description, features, promotional deals and outbound plan links.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-HuJ98UzzXQPXmdSyp-laZrRcVf8n-images_%288%29.jfif",
+    "category": "business",
+    "displayCategory": "Other",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 103,
+    "lastModified": "2026-12-18T23:33:18.439Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "YouTube Transcript Scraper — SRT/VTT, No Browser",
+    "slug": "youtube-subtitle-scraper-fast",
+    "url": "https://apify.com/ahmed_jasarevic/youtube-subtitle-scraper-fast",
+    "description": "From $0.01 per video with captions. Extract YouTube transcripts and subtitles with full video metadata via direct HTTP calls, no headless browser. Bulk-process videos, Shorts and playlists in manual or auto-generated tracks, export SRT/VTT files, and never pay for videos without captions.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-2FhJrBvkqpmJfFNuv-ruay4gDcIP-images_%2813%29.jfif",
+    "category": "videos",
+    "displayCategory": "Social Media",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 57,
+    "lastModified": "2026-12-18T23:33:03.571Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Caring.com Senior Living Scraper — Prices & Reviews",
+    "slug": "caring-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/caring-scraper",
+    "description": "From $2/1K per facility. Extract senior living facilities from Caring.com via its internal JSON search endpoint with no browser rendering: assisted living, memory care and independent living, with facility name, address, care types, aggregate rating and review count, advertised starting price,",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-ayXVbQTyP9vmFkIic-cJaJfQ3V8R-images_%2854%29.png",
+    "category": "lead_generation",
+    "displayCategory": "Lead Generation",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 38,
+    "lastModified": "2026-12-18T23:33:03.444Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Jora Australia Jobs Scraper — Salaries & Apply Links",
+    "slug": "jora-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/jora-scraper",
+    "description": "From $0.80/1K results. Scrape Australia job market data from Jora.com by keyword and location or direct search/job URLs: title, company, location, parsed salary bounds and currency, work type, full description and apply URL from listing detail pages.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-Daqu9fkacuy7Vapfz-gOLvF9yH2I-jora_logo.jfif",
+    "category": "jobs",
+    "displayCategory": "Jobs",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 3,
+    "totalRuns": 131,
+    "lastModified": "2026-12-18T23:32:48.522Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Property24 South Africa Scraper — Prices & Rentals",
+    "slug": "property24-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/property24-scraper",
+    "description": "From $0.50/1K results. Extract Property24.com (South Africa) listings for sale, to rent and bank repossessions: price in ZAR, beds/baths, floor and erf size, suburb/city/province, GPS, levies and rates, photos, plus agent and agency contacts.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-thHt5PVAL8E5e6l5y-IS0WCKktp1-unnamed_%281%29.webp",
+    "category": "real_estate",
+    "displayCategory": "Real Estate",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 4,
+    "totalRuns": 83,
+    "lastModified": "2026-12-18T23:32:48.057Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Coolblue Price Scraper — NL/BE/DE Prices & Stock",
+    "slug": "coolblue-nl-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/coolblue-nl-scraper",
+    "description": "From $0.20/1K results. Scrape Coolblue product data from the Netherlands, Belgium and Germany stores over plain HTTP: current and list prices, discount amounts and percentages, stock and delivery status, ratings, review counts, pros/cons, specifications and images.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-TI4myhpuTXAJw0Ziy-YiY6tGpru9-Logo-coolblue-500x500.jpg",
+    "category": "ecommerce",
+    "displayCategory": "Finance",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 6,
+    "totalRuns": 115,
+    "lastModified": "2026-12-18T23:32:47.539Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Roblox Username Checker — Bulk Availability & Profiles",
+    "slug": "roblox-username-checker",
+    "url": "https://apify.com/ahmed_jasarevic/roblox-username-checker",
+    "description": "From $5/1K results. Check Roblox usernames in bulk and get a clear available, taken or invalid verdict with reasons and timestamps. Enrich taken names with public profiles, display names and avatars, or monitor names and trigger webhooks when availability changes.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-Gm1QARpaJ4rFizl8G-aC7J8g4QvP-Roblox_Logo_2025.png",
+    "category": "social_media",
+    "displayCategory": "Social Media",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 47,
+    "totalRuns": 408,
+    "lastModified": "2026-12-18T23:32:47.474Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Nykaa Beauty Scraper — India Prices & Reviews",
+    "slug": "nykaa-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/nykaa-scraper",
+    "description": "From $2.50/1K results. Scrape Nykaa beauty and personal-care products via the site's public JSON endpoints: brand, title, MRP and selling price, discount depth, shades, stock, ingredients, ratings and customer reviews. Built for India beauty price monitoring and competitor datasets.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-zSmcefMec5A3seI3i-hJRRZ5Fhjk-images_%2816%29.jpg",
+    "category": "ecommerce",
+    "displayCategory": "E-commerce",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 9,
+    "totalRuns": 84,
+    "lastModified": "2026-12-18T23:32:30.402Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Naukri Jobs Scraper — India Salaries & Skills Data",
+    "slug": "naukri-job-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/naukri-job-scraper",
+    "description": "From $0.35/1K results. Extract Indian job listings from Naukri.com with 40+ fields per posting: title, company, location, salary ranges in INR with numeric bounds, experience, skills, recruiter names, company rating and full descriptions.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-PcuH5Bet8s1UAh7oa-cm1lTPFnHf-images_%2810%29.png",
+    "category": "jobs",
+    "displayCategory": "Jobs",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 15,
+    "totalRuns": 649,
+    "lastModified": "2026-12-18T23:32:30.366Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Compass Homes & Agents Scraper — US Listings & Leads",
+    "slug": "compass-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/compass-scraper",
+    "description": "From $2/1K results. Collect Compass.com property listings by city, neighborhood, ZIP or listing URL: prices, full street address, beds, baths, square footage, status, photos and agent contacts with optional enrichment. Built for US real estate market research and agent lead generation.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-24zFFMbnysb6YB7Fx-2dz82FxXV4-the-word-compass-with-the-compass-icon-as-the-letter-o-word-mark",
+    "category": "real_estate",
+    "displayCategory": "Lead Generation",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 8,
+    "totalRuns": 578,
+    "lastModified": "2026-12-18T23:32:14.350Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Jumia Marketplace Scraper — 9 African Countries",
+    "slug": "jumia-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/jumia-scraper",
+    "description": "From $0.90/1K results. Scrape Jumia across Nigeria, Egypt, Kenya, Morocco, Ghana, Uganda, Côte d'Ivoire, Tunisia and Algeria: current and previous prices, discounts, sellers, official-store flags, ratings, availability and images, plus optional customer reviews.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-j2iydA4zhf7Ugoofn-CPRfgkrehL-unnamed.jpg",
+    "category": "ecommerce",
+    "displayCategory": "E-commerce",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 10,
+    "totalRuns": 203,
+    "lastModified": "2026-12-18T23:32:14.313Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Reviews.io Scraper — Ratings, All Reviews & Replies",
+    "slug": "reviews-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/reviews-scraper",
+    "description": "From $5/1K results. Collect Reviews.io company profiles and customer reviews by store slug: aggregate rating, review counts, recommendation rates, author, star rating, exact date, full review text, verified-buyer status, helpful votes, photos and merchant replies.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-im2QvSPELFiXPBQIf-2Wx31EVy9q-images_%2824%29.png",
+    "category": "business",
+    "displayCategory": "Other",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 12,
+    "totalRuns": 134,
+    "lastModified": "2026-12-18T23:32:14.011Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "PropertyGuru Scraper — SG/MY/TH Listings & PSF · $0.85/1K",
+    "slug": "propertyguru-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/propertyguru-scraper",
+    "description": "Scrape PropertyGuru Group listings from Singapore, Malaysia and Thailand portals (including ddproperty.com) in one merged run: price and price-per-area, beds/baths, area, tenure, MRT/station access, agent details and photos, for sale and rent. Export structured records from $0.85/1K as JSON/CSV.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-gJQIw1POjcwt5hfBf-3PhzTxJhEp-images_%284%29.jfif",
+    "category": "real_estate",
+    "displayCategory": "Real Estate",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 10,
+    "totalRuns": 820,
+    "lastModified": "2026-12-18T23:32:13.485Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Ceneo Price Scraper — PL Offers, Specs & Reviews",
+    "slug": "ceneo-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/ceneo-scraper",
+    "description": "From $0.40/1K results. Extract Ceneo.pl price comparison data from search, category or product URLs: per-shop offers with prices, ratings and review counts, plus specs and images. Returns the lowest price, price range and full offer list per product, with optional review extraction.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-7ZMoScLdEsbTleATo-9g4OuXxwz9-images_%2812%29.jpg",
+    "category": "ecommerce",
+    "displayCategory": "E-commerce",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 7,
+    "totalRuns": 458,
+    "lastModified": "2026-12-18T23:31:56.301Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Justia Lawyer Scraper — Attorney Leads & Phone Numbers",
+    "slug": "lawyers-justia-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/lawyers-justia-scraper",
+    "description": "Scrape lawyer profiles and attorney leads from the Justia Lawyer Directory by state, city, practice area or profile URL: name, firm, phone, practice areas, Justia rating, peer reviews and credentials, with optional full-profile enrichment. One structured row per lawyer, from $0.90/1K. JSON/CSV.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-TqXzQaYmqfStVa4cM-uCEumQQMD2-justia_logo.jfif",
+    "category": "lead_generation",
+    "displayCategory": "Lead Generation",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 9,
+    "totalRuns": 134,
+    "lastModified": "2026-12-18T23:31:56.286Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "HousingAnywhere Rentals Scraper — EU Mid-Term Rents",
+    "slug": "housinganywhere-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/housinganywhere-scraper",
+    "description": "From $0.75/1K results. Extract HousingAnywhere mid-term rentals with one request per city search: rent, estimated bills, total monthly EUR cost, room type, size, furnishing and availability, fetched via the site's frontend HTTP requests with no browser rendering.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-F6wlBGv24D73d6oIP-gNl702YF5D-housinganywhere_logo.jfif",
+    "category": "real_estate",
+    "displayCategory": "Real Estate",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 13,
+    "totalRuns": 187,
+    "lastModified": "2026-12-18T23:31:40.525Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "TikTok Audience Demographics — Country, Age & Gender",
+    "slug": "tiktok-audience-demographics",
+    "url": "https://apify.com/ahmed_jasarevic/tiktok-audience-demographics",
+    "description": "From $0.25 per creator sample. Estimate a TikTok creator's audience by country plus age, gender, devices and performance, combining public engagement signals with the TikTok One follower profile.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-jA9GqBquINgIp0HNr-kzvBQncHpb-images_%2858%29.png",
+    "category": "social_media",
+    "displayCategory": "Social Media",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 6,
+    "totalRuns": 113,
+    "lastModified": "2026-12-18T23:31:40.518Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Toptal Freelance Jobs Scraper — Skills & Rates",
+    "slug": "toptal-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/toptal-scraper",
+    "description": "From $4/1K results. Extract Toptal freelance job listings from public job and skill-category pages: titles, categories, skill subcategories, required skills, client industry, work type, commitment, timezone and rates.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-Kl37qPgepLIKA2I5d-MFuFBVMyB0-images_%284%29.jfif",
+    "category": "jobs",
+    "displayCategory": "Jobs",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 15,
+    "totalRuns": 110,
+    "lastModified": "2026-12-18T23:31:39.981Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Notino Beauty Scraper — 27 Shops, Prices & Reviews",
+    "slug": "notino-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/notino-scraper",
+    "description": "From $2.50/1K results. Scrape Notino's beauty catalog from 27 country shops: products, brands, variants, prices in local currency, ratings and customer reviews. Paste a search, brand or category URL and get the full result set enriched via Notino's backend API, with no browser needed.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-AYPCI4NacAfhS5Gff-VeSuTohxj2-notino2.png",
+    "category": "ecommerce",
+    "displayCategory": "E-commerce",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 17,
+    "totalRuns": 153,
+    "lastModified": "2026-12-18T23:31:39.499Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Zalando Price Monitor — EU Prices, Stock & Discounts",
+    "slug": "zalando-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/zalando-scraper",
+    "description": "From $1.50/1K results. Track Zalando products and prices across European storefronts: current and promotional prices, discounts, stock, sizes, specs, brand and reviews, enriched from Zalando's embedded listing data. Built for fashion price monitoring, MAP checks and market research.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-prBYshOhxIsaahUQ8-hbM1JXR1hG-zalando-logo.png",
+    "category": "ecommerce",
+    "displayCategory": "Finance",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 35,
+    "totalRuns": 6665,
+    "lastModified": "2026-12-18T23:31:22.892Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "USAJOBS Federal Jobs Scraper — GS Pay & Salary Ranges",
+    "slug": "usajobs-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/usajobs-scraper",
+    "description": "From $0.90/1K results. Collect USAJOBS federal job announcements without using the official developer API key: agency and department, salary ranges, GS pay grades, security clearance, remote flags, hiring paths, occupational series, locations, duties and closing dates.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-AK8aafgFGGemhyqGm-zhuDjbpCXn-unnamed_%281%29.png",
+    "category": "jobs",
+    "displayCategory": "Jobs",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 14,
+    "totalRuns": 355,
+    "lastModified": "2026-12-18T23:31:22.889Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Copart Salvage Auction Scraper — Bids, VINs & Damage",
+    "slug": "copart-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/copart-scraper",
+    "description": "From $0.70/1K results. Extract Copart salvage auction lots via the public JSON endpoints the site itself uses: VIN, year/make/model, specs, damage codes, odometer, current bid, buy-it-now price and yard location. Built for car flipping, export deals, parts sourcing and auction market research.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-cIRPJiE9JW0AEB7KK-YwExP2exZ3-images_%286%29.jfif",
+    "category": "ecommerce",
+    "displayCategory": "E-commerce",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 21,
+    "totalRuns": 462,
+    "lastModified": "2026-12-18T23:31:06.824Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "MouthShut Reviews Scraper — India Pros & Cons, All Reviews",
+    "slug": "mouthshut-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/mouthshut-scraper",
+    "description": "From $3/1K results. Scrape MouthShut product ratings and customer reviews from India's largest review platform: MouthShut Score, star ratings, full text with pros and cons, reviewer location, verified flags and brand replies.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-az28KfooBehol1vnZ-UjUXxfafvu-images_%2811%29.jfif",
+    "category": "business",
+    "displayCategory": "Other",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 16,
+    "totalRuns": 139,
+    "lastModified": "2026-12-18T23:31:06.437Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Viator & TripAdvisor Reviews Scraper — Dual Source",
+    "slug": "viator-reviews-scraper-dual-source-from-tripadvisor",
+    "url": "https://apify.com/ahmed_jasarevic/viator-reviews-scraper-dual-source-from-tripadvisor",
+    "description": "From $0.90/1K results. Collect Viator and TripAdvisor tour reviews in one run: ratings, titles, full review text, dates, authors and traveler types per tour or activity.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-nkTmoCGmk2gmnGaw7-eLYBD7rosJ-unnamed_%282%29.png",
+    "category": "travel",
+    "displayCategory": "Travel",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 33,
+    "totalRuns": 1082,
+    "lastModified": "2026-12-18T23:31:06.349Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Jooble Jobs Scraper — Salaries & Apply Links, 70+ Countries",
+    "slug": "jooble-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/jooble-scraper",
+    "description": "From $1/1K results. Jooble scraper and unofficial Jooble API alternative. Collect job listings across 70+ countries by keyword and location: titles, companies, salaries, full descriptions, job types, apply links and posting dates.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-KHAqmrRwdzcyt7rtO-bpHdQ8IlzK-lg-67df4c8119808-Jooble.png",
+    "category": "jobs",
+    "displayCategory": "Jobs",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 68,
+    "totalRuns": 580,
+    "lastModified": "2026-12-18T23:30:47.020Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "YouTube to MP3 Downloader — Bulk Audio, MP3/M4A/WAV",
+    "slug": "yt-audio-extractor",
+    "url": "https://apify.com/ahmed_jasarevic/yt-audio-extractor",
+    "description": "From $0.12 per delivered track. Download audio from public YouTube and YouTube Music links in MP3, M4A, WebM, FLAC, WAV, Ogg Vorbis or ALAC, preserving native quality where YouTube provides it.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-RNiOfPiTUDr8ZRrY7-mBxJfAdv7q-youtube-logo-youtube-icon-transparent-free-png.png",
+    "category": "videos",
+    "displayCategory": "Social Media",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 42,
+    "totalRuns": 206,
+    "lastModified": "2026-12-18T23:30:30.720Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Discord Username Checker — Bulk Availability, 500/Run",
+    "slug": "discord-username-checker",
+    "url": "https://apify.com/ahmed_jasarevic/discord-username-checker",
+    "description": "From $4/1K results. Bulk-check up to 500 Discord usernames per run and get available, taken or invalid verdicts with exact error codes and diagnostic messages.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-oehphNMh22dizTw8n-bc4bBCrrs2-discord_PNG8.png",
+    "category": "social_media",
+    "displayCategory": "Social Media",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 137,
+    "totalRuns": 2262,
+    "lastModified": "2026-12-18T23:30:30.570Z",
+    "rating": 5,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Twitter (X) Quotes & Reposts Scraper  | 💰 From $0.10/1K",
+    "slug": "x-quotes-reposts-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/x-quotes-reposts-scraper",
+    "description": "💰 From $0.10/1K Scrape every quote tweet and reposting account for any Twitter (X) post: author profile, follower counts, engagement, text and media. Runs over plain HTTP with no browser, using your own burner-account session.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-9Lxu6iV8fiINNqgQK-DC8lsdO7rZ-images_%2835%29.png",
+    "category": "social_media",
+    "displayCategory": "Social Media",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 6,
+    "totalRuns": 147,
+    "lastModified": "2026-12-18T17:32:45.703Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "NAIC Insurance License Lookup [💰$1.5/1K] | NPN Data",
+    "slug": "naic-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/naic-scraper",
+    "description": "[💰$1.5/1K] Verify insurance producer licenses via the NAIC State Based Systems lookup — search by NPN, name, license number or FEIN across 30+ US jurisdictions — for insurance compliance, agent verification and CRM enrichment.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-ZE7OqTIWENoTsz0sX-Zcs5weYZuP-images_%285%29.jfif",
+    "category": "developer_tools",
+    "displayCategory": "Finance",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 5,
+    "totalRuns": 143,
+    "lastModified": "2026-12-17T11:29:50.976Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "StepStone German Jobs [💰$0.35/1K] | Employers & Listings",
+    "slug": "stepstone-job-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/stepstone-job-scraper",
+    "description": "[💰$0.35/1K] Extract StepStone job listings — title, company, location, salary, employment type and apply link — for German job market data, hiring-intent signals and recruiting research.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-5dpXc9NKjrr5ePRxw-3kidtEURyE-ngn8vRESTkseyWE6p-actor-pIVhuvHZkW2Llfjrr-8NiqKze465-stepstone.w",
+    "category": "jobs",
+    "displayCategory": "Jobs",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 4,
+    "totalRuns": 221,
+    "lastModified": "2026-12-15T20:09:31.555Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Snapchat Scraper | Profiles | Stories | Spotlight | Lenses",
+    "slug": "snapchat-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/snapchat-scraper",
+    "description": "Public Snapchat data without login: profiles with subscriber counts, stories, highlights, Spotlight videos, lenses, Explore and Discover feeds, comments and transcripts.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-jov5ja4mwL2oLBFkO-4PUB9iIwR5-images_%2810%29.png",
+    "category": "social_media",
+    "displayCategory": "Social Media",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 3,
+    "totalRuns": 40,
+    "lastModified": "2026-12-13T20:34:04.224Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Lamudi Property Leads [💰$1.2/1K] | Indonesia, PH, Mexico",
+    "slug": "lamudi-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/lamudi-scraper",
+    "description": "[💰$1.2/1K] Extract Lamudi property listings from Indonesia, Philippines and Mexico — price, bedrooms, size, coordinates, amenities, photos and agent contacts — for property market research and real estate lead generation.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-9TqjuzpGEIYtvzSAb-C4NcNdqGSm-unnamed_%2814%29.png",
+    "category": "real_estate",
+    "displayCategory": "Real Estate",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 3,
+    "totalRuns": 138,
+    "lastModified": "2026-12-13T19:52:51.791Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
     "title": "Expedia Scraper [$2/1K] | Hotel Reviews",
     "slug": "expedia-reviews-scraper",
     "url": "https://apify.com/ahmed_jasarevic/expedia-reviews-scraper",
@@ -12,27 +1133,8 @@
       "pricePerUnit": null
     },
     "totalUsers": 2,
-    "totalRuns": 232,
+    "totalRuns": 234,
     "lastModified": "2026-12-13T10:29:48.124Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Glassdoor Reviews, Salaries & Jobs – Unofficial Glassdoor API",
-    "slug": "glassdoor-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/glassdoor-scraper",
-    "description": "[$0.5💰] The only Glassdoor scraper covering all 5 data types — company reviews, jobs, salaries, interviews & ratings — in one run. Up to 3× cheaper than competitors, from just $0.50 per 1,000 items. Structured JSON, no login, full pagination, and separate datasets per command.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-YxOO9bQpUeVFZCZnO-EO54XrOor0-images_%286%29.png",
-    "category": "lead_generation",
-    "displayCategory": "Jobs",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 14,
-    "totalRuns": 499,
-    "lastModified": "2026-12-12T17:16:25.982Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -76,82 +1178,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "Vivino Wine Database – Ratings, Prices & Taste Profiles",
-    "slug": "vivino-reviews-taste-profile-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/vivino-reviews-taste-profile-scraper",
-    "description": "[$1.7/1K💰]  Extract wine data from Vivino — grape varieties, ratings, prices, food pairings and regions. Analyze regional preferences and price-rating correlations.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-HTNhM3KwZQwWH77Qf-R57XH9NxkX-ckyycsi9i00027b9gh6ww46da.jpg",
-    "category": "developer_tools",
-    "displayCategory": "E-commerce",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 13,
-    "totalRuns": 347,
-    "lastModified": "2026-12-07T13:18:55.445Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Skool Scraper [💰$1.5/1K] | Members | Hidden Emails | Profiles",
-    "slug": "ultimate-skool-scraper-members-groups-hidden-emails",
-    "url": "https://apify.com/ahmed_jasarevic/ultimate-skool-scraper-members-groups-hidden-emails",
-    "description": "Scrape Skool community members with hidden emails, bios, socials, user levels and activity data. Extract group memberships, gamification status and owner details - $1.5/1K results.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-raWRBsiSIMiKmftea-Cd9MlXauG1-bcE6coeH8E3VHWA2N-skool.webp",
-    "category": "lead_generation",
-    "displayCategory": "Social Media",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 33,
-    "totalRuns": 284,
-    "lastModified": "2026-12-07T13:18:28.602Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Skool Group Scraper [💰$2/1K] | Members | Gamification | Price",
-    "slug": "skool-group-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/skool-group-scraper",
-    "description": "Collect Skool community data: group identity, member and post counts, pricing, benefits, gamification levels, owner details, settings and visual assets.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-XXe7A6OchaJK6VeAq-KaphIvzQJQ-bcE6coeH8E3VHWA2N-skool.webp",
-    "category": "social_media",
-    "displayCategory": "Social Media",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 8,
-    "totalRuns": 239,
-    "lastModified": "2026-12-07T13:18:18.298Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "VIN Decoder [💰$2/1K] | Vehicle Specs | Safety Recalls | NHTSA",
-    "slug": "universal-vin-decoder-recall-auditor",
-    "url": "https://apify.com/ahmed_jasarevic/universal-vin-decoder-recall-auditor",
-    "description": "Decode any VIN to full vehicle specifications and audit open safety recalls from NHTSA - engine, transmission, ADAS features, affected components, risk summaries and remedies.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-7bhd75NGjPmBNPctm-otDmfR9PRc-blog-vin-number-lookup-hero.png",
-    "category": "developer_tools",
-    "displayCategory": "Automotive",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 28,
-    "totalRuns": 269,
-    "lastModified": "2026-12-07T13:17:51.939Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "Mobile.de Scraper [$0.7/1K] | German Car Listings",
     "slug": "apify-suchen-mobile-scraper",
     "url": "https://apify.com/ahmed_jasarevic/apify-suchen-mobile-scraper",
@@ -182,8 +1208,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 28,
+    "totalUsers": 1,
+    "totalRuns": 29,
     "lastModified": "2026-11-29T12:11:44.267Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -228,25 +1254,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "Bayut UAE $0.60💰 Property & Agent Leads – Dubai Real Estate",
-    "slug": "bayut-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/bayut-scraper",
-    "description": "[$0.60💰] Scrape Bayut.com — the Gulf's #1 property portal — for structured real estate data across 5 markets: UAE, Saudi Arabia, Qatar, Jordan & Oman. Track AED asking prices, Dubai off-plan projects, and developer & agency profiles for cross-market research and price monitoring.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-3jkuNDtlKh6lPrHNW-U9LC5jf32z-images_%282%29.png",
-    "category": "real_estate",
-    "displayCategory": "Real Estate",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 25,
-    "totalRuns": 423,
-    "lastModified": "2026-11-28T20:49:44.942Z",
-    "rating": 5,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "CareerBuilder US Jobs [💰$2/1K] | Salaries & Remote Data",
     "slug": "careerbuilder-scraper",
     "url": "https://apify.com/ahmed_jasarevic/careerbuilder-scraper",
@@ -266,25 +1273,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "NAIC Insurance License Lookup [💰$1.5/1K] | NPN Data",
-    "slug": "naic-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/naic-scraper",
-    "description": "[💰$1.5/1K] Verify insurance producer licenses via the NAIC State Based Systems lookup — search by NPN, name, license number or FEIN across 30+ US jurisdictions — for insurance compliance, agent verification and CRM enrichment.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-ZE7OqTIWENoTsz0sX-Zcs5weYZuP-images_%285%29.jfif",
-    "category": "developer_tools",
-    "displayCategory": "Finance",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 4,
-    "totalRuns": 139,
-    "lastModified": "2026-11-28T16:58:43.108Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "Realtor.com Agent Leads [💰$1/1K] | Phones & Emails",
     "slug": "realtor-agent-scraper",
     "url": "https://apify.com/ahmed_jasarevic/realtor-agent-scraper",
@@ -296,8 +1284,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 4,
-    "totalRuns": 143,
+    "totalUsers": 5,
+    "totalRuns": 144,
     "lastModified": "2026-11-28T16:58:41.859Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -315,8 +1303,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 4,
-    "totalRuns": 105,
+    "totalUsers": 5,
+    "totalRuns": 111,
     "lastModified": "2026-11-28T16:58:40.565Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -334,66 +1322,9 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 10,
-    "totalRuns": 132,
+    "totalUsers": 11,
+    "totalRuns": 136,
     "lastModified": "2026-11-28T16:58:39.343Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Compass US Homes & Agents [💰$2/1K] | NYC & Agent Leads",
-    "slug": "compass-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/compass-scraper",
-    "description": "[💰$2/1K] Collect Compass.com property listings by city, neighborhood or ZIP — prices, addresses, beds, baths, square footage and agent contacts — for US real estate market research and agent lead generation.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-24zFFMbnysb6YB7Fx-2dz82FxXV4-the-word-compass-with-the-compass-icon-as-the-letter-o-word-mark",
-    "category": "real_estate",
-    "displayCategory": "Lead Generation",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 8,
-    "totalRuns": 527,
-    "lastModified": "2026-11-28T16:58:38.049Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Talabat Menus & Prices [💰$0.5/1K] | UAE & 9 Countries",
-    "slug": "talabat-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/talabat-scraper",
-    "description": "[💰$0.5/1K] Extract Talabat restaurants, menus, prices and meal choice trees — for food delivery market research, competitor price monitoring and restaurant database building across UAE, Dubai and 9 MENA countries.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-ejbqaJ1Tw4ft2rHNU-407pNoEuiL-images_%288%29.png",
-    "category": "ecommerce",
-    "displayCategory": "E-commerce",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 10,
-    "totalRuns": 127,
-    "lastModified": "2026-11-28T16:58:36.835Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Jumia African Marketplace [💰$0.9/1K] | 9 Countries",
-    "slug": "jumia-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/jumia-scraper",
-    "description": "[💰$0.9/1K] Scrape Jumia across Nigeria, Egypt, Kenya, Morocco, Ghana, Uganda, Côte d'Ivoire, Tunisia and Algeria — prices, discounts, sellers, official-store flags, ratings and availability — for African e-commerce research.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-j2iydA4zhf7Ugoofn-CPRfgkrehL-unnamed.jpg",
-    "category": "ecommerce",
-    "displayCategory": "E-commerce",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 8,
-    "totalRuns": 183,
-    "lastModified": "2026-11-28T16:58:35.485Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -411,7 +1342,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 3,
-    "totalRuns": 149,
+    "totalRuns": 150,
     "lastModified": "2026-11-28T16:58:34.276Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -449,7 +1380,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 11,
-    "totalRuns": 415,
+    "totalRuns": 417,
     "lastModified": "2026-11-28T16:51:35.212Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -505,8 +1436,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 20,
-    "totalRuns": 255,
+    "totalUsers": 21,
+    "totalRuns": 266,
     "lastModified": "2026-11-28T16:51:31.633Z",
     "rating": 5,
     "hasDeepDive": false,
@@ -525,7 +1456,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 26,
-    "totalRuns": 792,
+    "totalRuns": 802,
     "lastModified": "2026-11-28T16:51:30.558Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -589,25 +1520,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "Viator Tour Reviews [💰$0.9/1K] | + TripAdvisor Source",
-    "slug": "viator-reviews-scraper-dual-source-from-tripadvisor",
-    "url": "https://apify.com/ahmed_jasarevic/viator-reviews-scraper-dual-source-from-tripadvisor",
-    "description": "[💰$0.9/1K] Collect Viator and TripAdvisor tour reviews in one run — ratings, titles, full review text, dates, authors and traveler types per tour — for tour operator reputation monitoring and travel market research. Dual source.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-nkTmoCGmk2gmnGaw7-eLYBD7rosJ-unnamed_%282%29.png",
-    "category": "travel",
-    "displayCategory": "Travel",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 31,
-    "totalRuns": 1066,
-    "lastModified": "2026-11-28T16:51:26.249Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "Chrono24 Watch Prices [💰$1/1K] | History & Market Data",
     "slug": "chrono24-scraper",
     "url": "https://apify.com/ahmed_jasarevic/chrono24-scraper",
@@ -619,8 +1531,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 25,
-    "totalRuns": 356,
+    "totalUsers": 27,
+    "totalRuns": 357,
     "lastModified": "2026-11-28T16:51:24.994Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -638,8 +1550,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 5,
-    "totalRuns": 68,
+    "totalUsers": 6,
+    "totalRuns": 70,
     "lastModified": "2026-11-28T16:23:24.890Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -798,25 +1710,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "2GIS Business Directory [💰$3/1K] | RU & CIS Companies",
-    "slug": "2gis-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/2gis-scraper",
-    "description": "[💰$3/1K] Extract business listings, reviews, jobs and real-estate data from 2GIS — the leading directory across Russia, Kazakhstan and CIS markets — with company names, phones, ratings and locations, for market research and lead generation.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-NUGLM8xayKYdg9jkq-xE1A6g5fM8-images_%2847%29.png",
-    "category": "lead_generation",
-    "displayCategory": "Lead Generation",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 45,
-    "lastModified": "2026-11-28T16:23:14.343Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "AllMyLinks Creator Leads [💰$5/1K] | Emails & Socials",
     "slug": "allmylinks-profile-scraper",
     "url": "https://apify.com/ahmed_jasarevic/allmylinks-profile-scraper",
@@ -847,8 +1740,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 257,
+    "totalUsers": 4,
+    "totalRuns": 260,
     "lastModified": "2026-11-28T16:13:36.759Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -886,7 +1779,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 2,
-    "totalRuns": 204,
+    "totalRuns": 205,
     "lastModified": "2026-11-28T16:13:34.324Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -923,8 +1816,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 8,
-    "totalRuns": 114,
+    "totalUsers": 9,
+    "totalRuns": 115,
     "lastModified": "2026-11-28T16:13:31.421Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -961,8 +1854,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 7,
-    "totalRuns": 79,
+    "totalUsers": 8,
+    "totalRuns": 80,
     "lastModified": "2026-11-28T16:13:28.901Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -981,7 +1874,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 3,
-    "totalRuns": 260,
+    "totalRuns": 291,
     "lastModified": "2026-11-28T16:13:27.847Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1018,8 +1911,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 20,
-    "totalRuns": 141,
+    "totalUsers": 22,
+    "totalRuns": 142,
     "lastModified": "2026-11-28T16:07:50.021Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1045,44 +1938,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "Toptal Freelance Jobs [💰$4/1K] | Skills & Industries",
-    "slug": "toptal-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/toptal-scraper",
-    "description": "[💰$4/1K] Extract Toptal freelance job listings from public job and skill-category pages — titles, categories, skill subcategories, required skills, industry, work type, commitment, timezone and rates — for freelance market research.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-Kl37qPgepLIKA2I5d-MFuFBVMyB0-images_%284%29.jfif",
-    "category": "jobs",
-    "displayCategory": "Jobs",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 13,
-    "totalRuns": 107,
-    "lastModified": "2026-11-28T16:07:47.475Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Amazon Best Sellers [💰$2.5/1K] | Prices, Ranks & Ratings",
-    "slug": "amazon-bestsellers-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/amazon-bestsellers-scraper",
-    "description": "[💰$2.5/1K] Scrape Amazon best seller lists across 21 marketplaces — ranked products with prices, ratings, review counts, categories and rankings — for product research, trend spotting and catalog building.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-Do453WelT2QTrC5aO-nJX801xy2c-images_%285%29.png",
-    "category": "ecommerce",
-    "displayCategory": "E-commerce",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 17,
-    "totalRuns": 339,
-    "lastModified": "2026-11-28T16:07:46.271Z",
-    "rating": 5,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "Kaufland.de Price Monitor [💰$1/1K] | Preise & Angebote",
     "slug": "kaufland-scraper",
     "url": "https://apify.com/ahmed_jasarevic/kaufland-scraper",
@@ -1095,7 +1950,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 6,
-    "totalRuns": 418,
+    "totalRuns": 456,
     "lastModified": "2026-11-28T16:07:43.600Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1114,27 +1969,8 @@
       "pricePerUnit": null
     },
     "totalUsers": 2,
-    "totalRuns": 25,
+    "totalRuns": 27,
     "lastModified": "2026-11-28T16:07:42.389Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "HousingAnywhere Rentals [💰$0.7/1K] | Mid-Term, Europe",
-    "slug": "housinganywhere-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/housinganywhere-scraper",
-    "description": "[💰$0.7/1K] Extract HousingAnywhere mid-term rentals in one request per city — rent, estimated bills, total monthly EUR cost, room type, size, furnishing and availability — for European mid-term rental market research across Italy, Spain, the Netherlands and more.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-F6wlBGv24D73d6oIP-gNl702YF5D-housinganywhere_logo.jfif",
-    "category": "real_estate",
-    "displayCategory": "Real Estate",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 11,
-    "totalRuns": 173,
-    "lastModified": "2026-11-28T16:07:41.147Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -1208,28 +2044,9 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 9,
-    "totalRuns": 179,
+    "totalUsers": 10,
+    "totalRuns": 181,
     "lastModified": "2026-11-28T16:00:45.473Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Ceneo PL Price Compare [💰$0.4/1K] | Offers & Reviews",
-    "slug": "ceneo-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/ceneo-scraper",
-    "description": "[💰$0.4/1K] Extract Ceneo.pl price comparison data — product offers with per-shop prices, ratings, review counts and specs — for Polish e-commerce price monitoring, repricing and product research.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-7ZMoScLdEsbTleATo-9g4OuXxwz9-images_%2812%29.jpg",
-    "category": "ecommerce",
-    "displayCategory": "E-commerce",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 5,
-    "totalRuns": 345,
-    "lastModified": "2026-11-28T16:00:44.256Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -1246,8 +2063,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 114,
+    "totalUsers": 4,
+    "totalRuns": 117,
     "lastModified": "2026-11-28T16:00:43.028Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1304,7 +2121,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 1,
-    "totalRuns": 53,
+    "totalRuns": 70,
     "lastModified": "2026-11-28T16:00:39.256Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1322,8 +2139,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 7,
-    "totalRuns": 188,
+    "totalUsers": 8,
+    "totalRuns": 206,
     "lastModified": "2026-11-28T16:00:37.913Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1360,8 +2177,8 @@
       "model": "pay-per-event",
       "pricePerUnit": 0.0015
     },
-    "totalUsers": 1,
-    "totalRuns": 92,
+    "totalUsers": 2,
+    "totalRuns": 93,
     "lastModified": "2026-11-28T16:00:35.105Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1387,25 +2204,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "StepStone German Jobs [💰$0.35/1K] | Employers & Listings",
-    "slug": "stepstone-job-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/stepstone-job-scraper",
-    "description": "[💰$0.35/1K] Extract StepStone job listings — title, company, location, salary, employment type and apply link — for German job market data, hiring-intent signals and recruiting research.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-5dpXc9NKjrr5ePRxw-3kidtEURyE-ngn8vRESTkseyWE6p-actor-pIVhuvHZkW2Llfjrr-8NiqKze465-stepstone.w",
-    "category": "jobs",
-    "displayCategory": "Jobs",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 4,
-    "totalRuns": 220,
-    "lastModified": "2026-11-28T15:48:29.018Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "Allegro PL Marketplace [💰$1.4/1K] | Prices, Sellers & EANs",
     "slug": "allegro-scraper",
     "url": "https://apify.com/ahmed_jasarevic/allegro-scraper",
@@ -1417,8 +2215,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 13,
-    "totalRuns": 251,
+    "totalUsers": 14,
+    "totalRuns": 253,
     "lastModified": "2026-11-28T15:48:27.662Z",
     "rating": 5,
     "hasDeepDive": false,
@@ -1475,27 +2273,8 @@
       "pricePerUnit": null
     },
     "totalUsers": 3,
-    "totalRuns": 80,
+    "totalRuns": 87,
     "lastModified": "2026-11-28T15:48:19.892Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Lamudi Property Leads [💰$1.2/1K] | Indonesia, PH, Mexico",
-    "slug": "lamudi-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/lamudi-scraper",
-    "description": "[💰$1.2/1K] Extract Lamudi property listings from Indonesia, Philippines and Mexico — price, bedrooms, size, coordinates, amenities, photos and agent contacts — for property market research and real estate lead generation.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-9TqjuzpGEIYtvzSAb-C4NcNdqGSm-unnamed_%2814%29.png",
-    "category": "real_estate",
-    "displayCategory": "Real Estate",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 127,
-    "lastModified": "2026-11-28T15:48:18.573Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -1551,7 +2330,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 4,
-    "totalRuns": 51,
+    "totalRuns": 52,
     "lastModified": "2026-11-28T15:48:14.855Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1572,44 +2351,6 @@
     "totalUsers": 2,
     "totalRuns": 18,
     "lastModified": "2026-11-28T15:48:13.686Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Skip Tracing Tool [💰$6/1K] | Addresses & Phones by Name",
-    "slug": "skip-trace-people-finder",
-    "url": "https://apify.com/ahmed_jasarevic/skip-trace-people-finder",
-    "description": "Find people records from a name, phone, address, email or lookup URL. Get phones, emails, current and previous addresses, aliases, age range, relatives and address history for lawful contact research.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-4cwNhgjlNP4eWD7jd-260mBFVvy8-images_%2837%29.png",
-    "category": "lead_generation",
-    "displayCategory": "Lead Generation",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 228,
-    "totalRuns": 27983,
-    "lastModified": "2026-11-28T15:48:12.434Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "YouTube to MP3 & Audio Downloader – Bulk MP3, M4A, WAV",
-    "slug": "yt-audio-extractor",
-    "url": "https://apify.com/ahmed_jasarevic/yt-audio-extractor",
-    "description": "Download audio from YouTube and YouTube Music in MP3, M4A, WebM, FLAC, WAV, Ogg Vorbis or ALAC. Each track includes a public download link, metadata, optional captions/transcripts and section trimming. Pay per delivered track plus saved storage; failed downloads are not charged.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-RNiOfPiTUDr8ZRrY7-mBxJfAdv7q-youtube-logo-youtube-icon-transparent-free-png.png",
-    "category": "videos",
-    "displayCategory": "Social Media",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 42,
-    "totalRuns": 206,
-    "lastModified": "2026-11-28T15:48:11.321Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -1672,25 +2413,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "Zalando Price Monitor [💰$1.5/1K] | Fashion Prices & Stock",
-    "slug": "zalando-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/zalando-scraper",
-    "description": "[💰$1.5/1K] Track Zalando products and prices across EU markets — product data, price changes, stock and reviews — for fashion price monitoring, MAP checks and market research.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-prBYshOhxIsaahUQ8-hbM1JXR1hG-zalando-logo.png",
-    "category": "ecommerce",
-    "displayCategory": "Finance",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 33,
-    "totalRuns": 6661,
-    "lastModified": "2026-11-28T15:24:12.566Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "Thumbtack Home Leads [💰$3/1K] | Pros, Phones & Reviews",
     "slug": "thumbtack-pros-scraper",
     "url": "https://apify.com/ahmed_jasarevic/thumbtack-pros-scraper",
@@ -1703,7 +2425,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 9,
-    "totalRuns": 135,
+    "totalRuns": 136,
     "lastModified": "2026-11-28T15:24:11.330Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1778,28 +2500,9 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 4,
-    "totalRuns": 63,
+    "totalUsers": 6,
+    "totalRuns": 104,
     "lastModified": "2026-11-28T15:24:05.943Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Copart Salvage Auction [💰$0.7/1K] | Lots, Bids & VINs",
-    "slug": "copart-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/copart-scraper",
-    "description": "[$0.7/1K💰] Extract Copart salvage auction lot data - VIN, damage, bids, buy-it-now price and yard location - for car flipping, export deals, parts sourcing and auction market research.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-cIRPJiE9JW0AEB7KK-YwExP2exZ3-images_%286%29.jfif",
-    "category": "ecommerce",
-    "displayCategory": "E-commerce",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 19,
-    "totalRuns": 451,
-    "lastModified": "2026-11-28T15:19:06.205Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -1835,8 +2538,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 62,
+    "totalUsers": 2,
+    "totalRuns": 68,
     "lastModified": "2026-11-28T15:18:59.999Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1881,25 +2584,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "PropertyFinder.ae Scraper [$0.85💰] | UAE Property | Leads",
-    "slug": "propertyfinder-scraper-cheap-newest",
-    "url": "https://apify.com/ahmed_jasarevic/propertyfinder-scraper-cheap-newest",
-    "description": "Extract property listings from PropertyFinder.ae — prices, areas, agent data and RERA permits for apartments, villas and commercial properties across all UAE Emirates.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-RNxsNfSyNFk4IdxZh-v11bP9tE2Y-images_%283%29.png",
-    "category": "real_estate",
-    "displayCategory": "Real Estate",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 16,
-    "totalRuns": 471,
-    "lastModified": "2026-11-27T22:24:30.735Z",
-    "rating": 3.044236573534491,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "SEEK Jobs & Recruiter Emails – Unofficial SEEK API (AU/NZ)",
     "slug": "seek-job-scraper",
     "url": "https://apify.com/ahmed_jasarevic/seek-job-scraper",
@@ -1912,7 +2596,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 3,
-    "totalRuns": 957,
+    "totalRuns": 1077,
     "lastModified": "2026-11-27T19:08:43.980Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1995,25 +2679,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "Yupoo Album Image Downloader -Bulk Product Photos for Resellers",
-    "slug": "yupoo-image-downloader",
-    "url": "https://apify.com/ahmed_jasarevic/yupoo-image-downloader",
-    "description": "Download Yupoo album images in bulk with catalog extraction for wholesale product photography",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-Sx9AsDQtSA58a2dAA-gHBvMvegyf-uzKUJ4BEbuzxP2FGv-actor-UAYk0FDgVBjF8WoAz-LjhQ4bxoXF-logo1_558_%28",
-    "category": "automation",
-    "displayCategory": "E-commerce",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 112,
-    "totalRuns": 386,
-    "lastModified": "2026-11-27T19:06:17.630Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "TikTok Shop Product Tracker – Sales, Prices & Stock Alerts",
     "slug": "tiktok-shop-monitor",
     "url": "https://apify.com/ahmed_jasarevic/tiktok-shop-monitor",
@@ -2025,8 +2690,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 30,
+    "totalUsers": 1,
+    "totalRuns": 31,
     "lastModified": "2026-11-27T19:05:12.943Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2044,85 +2709,9 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 27,
+    "totalUsers": 3,
+    "totalRuns": 28,
     "lastModified": "2026-11-27T19:04:24.840Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Naukri Jobs & Salary Data $0.35/1K💰 – India Job Market Scraper",
-    "slug": "naukri-job-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/naukri-job-scraper",
-    "description": "[$0.35/1K💰]  Extract Indian job listings from Naukri.com — India's #1 job board. Get titles, companies, salary ranges (INR), experience, skills, recruiter names, and full descriptions across Bangalore, Mumbai, Delhi and Hyderabad. Ideal for Indian salary benchmarking and recruitment research.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-PcuH5Bet8s1UAh7oa-cm1lTPFnHf-images_%2810%29.png",
-    "category": "jobs",
-    "displayCategory": "Jobs",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 15,
-    "totalRuns": 631,
-    "lastModified": "2026-11-27T19:00:41.675Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Discord Username Availability Checker – Bulk Check for Brands",
-    "slug": "discord-username-checker",
-    "url": "https://apify.com/ahmed_jasarevic/discord-username-checker",
-    "description": "Bulk-check up to 500 Discord usernames per run and get available, taken or invalid verdicts with exact error codes. A concise summary makes handle research and brand screening fast and easy.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-oehphNMh22dizTw8n-bc4bBCrrs2-discord_PNG8.png",
-    "category": "social_media",
-    "displayCategory": "Social Media",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 133,
-    "totalRuns": 2180,
-    "lastModified": "2026-11-27T18:59:42.643Z",
-    "rating": 5,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Idealo Price Monitoring – German Market Prices & History",
-    "slug": "idealo-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/idealo-scraper",
-    "description": "Extract idealo price comparison data from 6 European markets: per-merchant offers with shipping and total, min/max/avg prices, ratings, specs and 3-month price history. Look up by search term, EAN/GTIN, ID, URL or category. An affordable alternative to building your own idealo scraper.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-yUuVlBzpzLL6slbPk-QYft2I4bB6-logo-idealo-computer-icons-symbol-portable-network-graphics-png-",
-    "category": "ecommerce",
-    "displayCategory": "E-commerce",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 55,
-    "totalRuns": 2212,
-    "lastModified": "2026-11-27T18:59:26.510Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Freelancer.com Project Scraper – Real-Time Gigs & Client Leads",
-    "slug": "freelancer-jobs-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/freelancer-jobs-scraper",
-    "description": "A fast and reliable scraper for extracting real-time freelance job listings from Freelancer.com. Supports advanced filtering by skills, budget, and keywords for lead generation and market research.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-XxFiY0jUTcyIaKOuX-1c9WCVasyR-freelancer-icon.webp",
-    "category": "jobs",
-    "displayCategory": "Jobs",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 61,
-    "totalRuns": 695,
-    "lastModified": "2026-11-27T18:59:07.106Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -2161,63 +2750,6 @@
     "totalUsers": 11,
     "totalRuns": 373,
     "lastModified": "2026-11-27T18:58:28.955Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "TikTok Creator Audience Demographics – by Country, Age & Gender",
-    "slug": "tiktok-audience-demographics",
-    "url": "https://apify.com/ahmed_jasarevic/tiktok-audience-demographics",
-    "description": "Get a TikTok creator audience by country plus age, gender, devices and performance. Combines public engagement signals with the TikTok One follower profile. Export to CSV, JSON or API.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-jA9GqBquINgIp0HNr-kzvBQncHpb-images_%2858%29.png",
-    "category": "social_media",
-    "displayCategory": "Social Media",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 6,
-    "totalRuns": 112,
-    "lastModified": "2026-11-27T18:57:38.242Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Beatport Top 100 & Charts Downloader – BPM, Key, CSV Export",
-    "slug": "beatport-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/beatport-scraper",
-    "description": "[$0.40/1K💰] Extract Beatport tracks, artists, releases and labels with BPM, musical key, Camelot notation, ISRC and prices. Search, charts and genre browse into clean, dataset-ready rows.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-EfoIE2xHYqmVrcIcP-alocdSfdvd-7f2798060d2e2a96bbf8bd2345cb5fd545de1ad9.jpeg",
-    "category": "ecommerce",
-    "displayCategory": "E-commerce",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 25,
-    "totalRuns": 2187,
-    "lastModified": "2026-11-27T18:57:21.454Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Jooble Scraper & API Alternative – Jobs, Salaries, Apply Links",
-    "slug": "jooble-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/jooble-scraper",
-    "description": "Jooble scraper and unofficial Jooble API alternative. Collect job listings across 70+ countries by keyword and location: titles, companies, salaries, full descriptions, job types, apply links and posting dates.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-KHAqmrRwdzcyt7rtO-bpHdQ8IlzK-lg-67df4c8119808-Jooble.png",
-    "category": "jobs",
-    "displayCategory": "Jobs",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 63,
-    "totalRuns": 571,
-    "lastModified": "2026-11-27T18:56:24.603Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -2349,7 +2881,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 5,
-    "totalRuns": 169,
+    "totalRuns": 170,
     "lastModified": "2026-11-23T15:37:41.988Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2368,28 +2900,9 @@
       "pricePerUnit": null
     },
     "totalUsers": 3,
-    "totalRuns": 244,
+    "totalRuns": 245,
     "lastModified": "2026-11-22T18:37:46.983Z",
     "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Reddit Scraper [💰$1.3/1K] | Posts | Comments | Subreddit Data",
-    "slug": "reddit-scraper-pro",
-    "url": "https://apify.com/ahmed_jasarevic/reddit-scraper-pro",
-    "description": "Reddit scraper and unofficial Reddit API alternative. Collect posts, comments and user data by URL or keyword with scores, authors, timestamps, flair and media — filterable by engagement, no login required.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-ICXhds4TXZQsIvRFN-6Nl9ktjgIx-reddit.png",
-    "category": "social_media",
-    "displayCategory": "Social Media",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 30,
-    "totalRuns": 464,
-    "lastModified": "2026-11-22T17:01:38.112Z",
-    "rating": 4.999999999999999,
     "hasDeepDive": false,
     "deepDiveUrl": ""
   },
@@ -2424,8 +2937,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 17,
+    "totalUsers": 3,
+    "totalRuns": 19,
     "lastModified": "2026-11-20T09:15:02.508Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2444,7 +2957,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 2,
-    "totalRuns": 16,
+    "totalRuns": 17,
     "lastModified": "2026-11-19T23:35:48.330Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2539,7 +3052,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 6,
-    "totalRuns": 151,
+    "totalRuns": 191,
     "lastModified": "2026-11-19T16:20:14.069Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2598,25 +3111,6 @@
     "totalUsers": 4,
     "totalRuns": 29,
     "lastModified": "2026-11-19T16:20:13.654Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Snapchat Scraper | Profiles | Stories | Spotlight | Lenses",
-    "slug": "snapchat-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/snapchat-scraper",
-    "description": "Public Snapchat data without login: profiles with subscriber counts, stories, highlights, Spotlight videos, lenses, Explore and Discover feeds, comments and transcripts.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-jov5ja4mwL2oLBFkO-4PUB9iIwR5-images_%2810%29.png",
-    "category": "social_media",
-    "displayCategory": "Social Media",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 34,
-    "lastModified": "2026-11-19T16:20:13.197Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -2767,7 +3261,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 4,
-    "totalRuns": 62,
+    "totalRuns": 65,
     "lastModified": "2026-11-19T16:20:12.355Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2842,8 +3336,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 156,
+    "totalUsers": 5,
+    "totalRuns": 252,
     "lastModified": "2026-11-19T16:20:12.047Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2907,25 +3401,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "Instagram Highlights Scraper [Only $2💰] | Stories | No Login",
-    "slug": "instagram-highlights-guest-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/instagram-highlights-guest-scraper",
-    "description": "Extract public Instagram highlights and every story item inside them with no login: media URLs, captions, hashtags, mentions, music and covers. Export clean JSON at $2 per 1,000 story items.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-c2ceIguWQmumKfGIo-6EQxh8TCrO-images_%289%29.jpg",
-    "category": "social_media",
-    "displayCategory": "Social Media",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 1,
-    "totalRuns": 51,
-    "lastModified": "2026-11-19T16:20:11.751Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "GetYourGuide Scraper [$1.6💰] | Tours | Prices | Reviews",
     "slug": "getyourguide-scraper",
     "url": "https://apify.com/ahmed_jasarevic/getyourguide-scraper",
@@ -2940,25 +3415,6 @@
     "totalUsers": 1,
     "totalRuns": 46,
     "lastModified": "2026-11-19T16:20:11.741Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "WhistleOut Scraper $0.0015💰 | Phone Plans | Broadband",
-    "slug": "whistleout-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/whistleout-scraper",
-    "description": "Monitor cell phone plan and internet deal prices, plus carrier plan data, from WhistleOut.com. Extract structured phone plan comparison data for price monitoring, telecom market research, and building plan comparison databases - no official API required.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-HuJ98UzzXQPXmdSyp-laZrRcVf8n-images_%288%29.jfif",
-    "category": "business",
-    "displayCategory": "Other",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 97,
-    "lastModified": "2026-11-19T16:20:11.675Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -3108,8 +3564,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 12,
+    "totalUsers": 3,
+    "totalRuns": 13,
     "lastModified": "2026-11-19T16:20:11.098Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3184,8 +3640,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 13,
+    "totalUsers": 1,
+    "totalRuns": 14,
     "lastModified": "2026-11-19T16:20:10.889Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3401,25 +3857,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "Coursera Scraper [Only $0.5/1K💰] | Course Catalog | Syllabus",
-    "slug": "coursera-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/coursera-scraper",
-    "description": "Scrape the Coursera catalogue — courses, specializations, professional certificates and guided projects — with syllabus modules, skills, difficulty, duration, ratings, reviews and pricing flags. HTTP-only, no browser, no API key. $0.0005 per product.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-gDrsYwfHbLs6U1cyc-xHFFc9muIm-images_%2814%29.png",
-    "category": "jobs",
-    "displayCategory": "Jobs",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 1,
-    "totalRuns": 74,
-    "lastModified": "2026-11-19T16:20:10.195Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "DesignCrowd Scraper [Only $4/1K💰] | Contests | Designers",
     "slug": "designcrowd-scraper",
     "url": "https://apify.com/ahmed_jasarevic/designcrowd-scraper",
@@ -3450,8 +3887,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 4,
-    "totalRuns": 95,
+    "totalUsers": 6,
+    "totalRuns": 101,
     "lastModified": "2026-11-19T16:20:10.038Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3469,8 +3906,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 114,
+    "totalUsers": 3,
+    "totalRuns": 129,
     "lastModified": "2026-11-19T16:20:09.961Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3526,8 +3963,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 43,
+    "totalUsers": 1,
+    "totalRuns": 46,
     "lastModified": "2026-11-19T16:20:09.806Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3679,7 +4116,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 1,
-    "totalRuns": 84,
+    "totalRuns": 86,
     "lastModified": "2026-11-19T16:20:09.238Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3700,6 +4137,44 @@
     "totalUsers": 3,
     "totalRuns": 38,
     "lastModified": "2026-11-19T16:20:09.237Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Foundit Scraper [$2.50/1K💰] | India Jobs & Salary Data",
+    "slug": "foundit-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/foundit-scraper",
+    "description": "Build an India job database from Foundit (formerly Monster India) - title, company, city, INR salary, experience band, skills, taxonomy, full description and apply URL. Two-stage run, no browser.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-ouNFgKxKFYizng7Rh-srQZlvgksv-images_%2811%29.png",
+    "category": "jobs",
+    "displayCategory": "Jobs",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 50,
+    "lastModified": "2026-11-19T16:20:09.106Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Newegg Scraper [$0.85/1K💰] | Prices, Sellers & Stock Data",
+    "slug": "newegg-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/newegg-scraper",
+    "description": "Scrape Newegg search, category and product data - price, list price, promo codes, eggs rating, stock quantity, Newegg-vs-marketplace seller, shipping cost, brand and model. Uses Newegg's own API, no browser.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-B6PjkefnUOQwWi5Lx-wQ2dJQGhJp-images.jpg",
+    "category": "ecommerce",
+    "displayCategory": "Finance",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 54,
+    "lastModified": "2026-11-19T16:20:09.100Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -3776,6 +4251,25 @@
     "totalUsers": 2,
     "totalRuns": 47,
     "lastModified": "2026-11-19T16:20:08.783Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Practo Scraper [$0.95/1K💰] | Doctor Data & Patient Reviews",
+    "slug": "practo-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/practo-scraper",
+    "description": "Build an India doctor database from Practo.com - qualifications, experience, consultation fee, recommendation %, clinic address, geo, services and medical council registration, plus a separate patient-stories dataset.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-SSvMKtpNfzuVaZX6s-87wBj7jWZt-images_%288%29.png",
+    "category": "lead_generation",
+    "displayCategory": "Lead Generation",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 56,
+    "lastModified": "2026-11-19T16:20:08.774Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -3926,7 +4420,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 2,
-    "totalRuns": 107,
+    "totalRuns": 1054,
     "lastModified": "2026-11-19T16:20:08.359Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3944,8 +4438,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 90,
+    "totalUsers": 3,
+    "totalRuns": 91,
     "lastModified": "2026-11-19T16:20:08.326Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -4180,25 +4674,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "Untappd Scraper [$0.06/1K] | Beer Ratings",
-    "slug": "untappd-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/untappd-scraper",
-    "description": "Collect Untappd beer and brewery data. Get styles, ABV, IBU, ratings, check-in totals, unique users, labels and descriptions, plus recent drinking activity with users, venues and tasting notes.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-lTDbtEPqQuuhKiPHM-LhhUXMJ7uB-images_%286%29.jfif",
-    "category": "ecommerce",
-    "displayCategory": "E-commerce",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 3,
-    "totalRuns": 259,
-    "lastModified": "2026-11-19T16:20:07.483Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "UK Planning Scraper [$5/1k💰] | Council Applications & Leads",
     "slug": "uk-scraper",
     "url": "https://apify.com/ahmed_jasarevic/uk-scraper",
@@ -4286,8 +4761,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 85,
+    "totalUsers": 4,
+    "totalRuns": 86,
     "lastModified": "2026-11-19T16:20:07.100Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -4305,8 +4780,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 73,
+    "totalUsers": 1,
+    "totalRuns": 74,
     "lastModified": "2026-11-19T16:20:07.086Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -4343,8 +4818,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 1,
-    "totalRuns": 176,
+    "totalUsers": 2,
+    "totalRuns": 179,
     "lastModified": "2026-11-19T16:20:06.978Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -4503,25 +4978,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "Jora Job Scraper [Only $0.20💰] | Australia | Salary Data",
-    "slug": "jora-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/jora-scraper",
-    "description": "Scrape Australia job market data from Jora.com — the SEEK-backed job search engine. Extract job title, company, location, salary, work type, full description and apply URL into a clean structured dataset for recruitment research, salary benchmarking and hiring trend monitoring.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-Daqu9fkacuy7Vapfz-gOLvF9yH2I-jora_logo.jfif",
-    "category": "jobs",
-    "displayCategory": "Jobs",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 3,
-    "totalRuns": 131,
-    "lastModified": "2026-11-19T16:20:06.308Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "Carsales Scraper [From $0.40💰] | Price Monitoring | Car Data",
     "slug": "carsales-scraper",
     "url": "https://apify.com/ahmed_jasarevic/carsales-scraper",
@@ -4593,25 +5049,6 @@
     "totalUsers": 3,
     "totalRuns": 92,
     "lastModified": "2026-11-19T16:20:05.996Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Companies House Scraper [Only $0.003💰] | Directors | SIC Codes",
-    "slug": "service-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/service-scraper",
-    "description": "Scrape UK Companies House data without an API key: company profiles, directors and officers, SIC codes, filing history, registered charges and persons with significant control. Perfect for UK B2B lead generation, KYC company verification and due diligence.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-VQPAJc9PpIzLx1ETF-7KtwVrITpX-images_%284%29.jfif",
-    "category": "lead_generation",
-    "displayCategory": "Lead Generation",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 77,
-    "lastModified": "2026-11-19T16:20:05.986Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -4705,7 +5142,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 1,
-    "totalRuns": 76,
+    "totalRuns": 81,
     "lastModified": "2026-11-19T16:20:05.786Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -4742,8 +5179,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 80,
+    "totalUsers": 3,
+    "totalRuns": 85,
     "lastModified": "2026-11-19T16:20:05.655Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -4878,25 +5315,6 @@
     "totalUsers": 1,
     "totalRuns": 25,
     "lastModified": "2026-11-19T16:20:05.320Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Caring.com Scraper [$5/1K💰] | Senior Living | Pricing",
-    "slug": "caring-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/caring-scraper",
-    "description": "Extract senior living facilities from Caring.com: assisted living, memory care and independent living with address, care types, rating, starting price, phone and optional reviews and amenities.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-ayXVbQTyP9vmFkIic-cJaJfQ3V8R-images_%2854%29.png",
-    "category": "lead_generation",
-    "displayCategory": "Lead Generation",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 38,
-    "lastModified": "2026-11-19T16:20:05.269Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -5046,8 +5464,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 25,
+    "totalUsers": 3,
+    "totalRuns": 26,
     "lastModified": "2026-11-19T16:20:04.861Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -5122,8 +5540,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 1,
-    "totalRuns": 33,
+    "totalUsers": 2,
+    "totalRuns": 35,
     "lastModified": "2026-11-19T16:20:04.532Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -5141,8 +5559,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 4,
-    "totalRuns": 55,
+    "totalUsers": 6,
+    "totalRuns": 58,
     "lastModified": "2026-11-19T16:20:04.510Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -5198,8 +5616,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 1,
-    "totalRuns": 65,
+    "totalUsers": 2,
+    "totalRuns": 66,
     "lastModified": "2026-11-19T16:20:04.375Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -5255,8 +5673,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 4,
-    "totalRuns": 74,
+    "totalUsers": 5,
+    "totalRuns": 75,
     "lastModified": "2026-11-19T16:20:04.288Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -5635,8 +6053,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 14,
+    "totalUsers": 3,
+    "totalRuns": 15,
     "lastModified": "2026-11-19T16:20:03.040Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -5845,7 +6263,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 1,
-    "totalRuns": 457,
+    "totalRuns": 465,
     "lastModified": "2026-11-19T16:20:02.451Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -5940,7 +6358,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 3,
-    "totalRuns": 106,
+    "totalRuns": 108,
     "lastModified": "2026-11-19T16:20:02.119Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -5961,6 +6379,25 @@
     "totalUsers": 2,
     "totalRuns": 59,
     "lastModified": "2026-11-19T16:20:02.094Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Made-in-China Scraper [Only $0.95/1K💰] | Suppliers | FOB | MOQ",
+    "slug": "made-in-china-com-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/made-in-china-com-scraper",
+    "description": "Scrape Made-in-China.com B2B products and suppliers - product name, FOB price range, MOQ, specs, images, supplier company profile, business type, member tier and audited status. Build China sourcing shortlists and price data with no login.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-is3nszMqeXcrt7v0c-T7QoP79QrO-images_%2836%29.png",
+    "category": "ecommerce",
+    "displayCategory": "E-commerce",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 36,
+    "lastModified": "2026-11-19T16:20:02.042Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -5999,25 +6436,6 @@
     "totalUsers": 2,
     "totalRuns": 37,
     "lastModified": "2026-11-19T16:20:01.804Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Nykaa Scraper [Only $2.50/1K💰] | Products | Reviews | India",
-    "slug": "nykaa-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/nykaa-scraper",
-    "description": "Scrape Nykaa beauty products — prices, MRP, discounts, shades, stock, ingredients, ratings and customer reviews — as clean JSON. Build India beauty price-monitoring, market-research and competitor datasets, then export to CSV, Excel, Google Sheets or your warehouse.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-zSmcefMec5A3seI3i-hJRRZ5Fhjk-images_%2816%29.jpg",
-    "category": "ecommerce",
-    "displayCategory": "E-commerce",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 7,
-    "totalRuns": 80,
-    "lastModified": "2026-11-19T16:20:01.782Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -6092,7 +6510,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 1,
-    "totalRuns": 62,
+    "totalRuns": 72,
     "lastModified": "2026-11-19T16:20:01.602Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -6186,8 +6604,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 45,
+    "totalUsers": 1,
+    "totalRuns": 46,
     "lastModified": "2026-11-19T16:20:01.338Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -6206,27 +6624,8 @@
       "pricePerUnit": null
     },
     "totalUsers": 1,
-    "totalRuns": 407,
+    "totalRuns": 647,
     "lastModified": "2026-11-19T16:20:01.226Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "YouTube Transcript Scraper 💰 From $0.01 | No Browser",
-    "slug": "youtube-subtitle-scraper-fast",
-    "url": "https://apify.com/ahmed_jasarevic/youtube-subtitle-scraper-fast",
-    "description": "Extract YouTube transcripts and subtitles with full video metadata — fast and without a browser. Bulk-process videos, shorts and playlists, get SRT/VTT files, and never pay for videos without captions.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-2FhJrBvkqpmJfFNuv-ruay4gDcIP-images_%2813%29.jfif",
-    "category": "videos",
-    "displayCategory": "Social Media",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 57,
-    "lastModified": "2026-11-19T16:20:01.221Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -6308,6 +6707,44 @@
     "deepDiveUrl": ""
   },
   {
+    "title": "CV-Library Scraper [$1/1K💰] | UK Jobs | Salary Data",
+    "slug": "cv-library-co-uk-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/cv-library-co-uk-scraper",
+    "description": "Scrape UK job listings from cv-library.co.uk: titles, companies, locations + geo-coordinates, parsed salaries, contract types, dates, full descriptions and apply URLs (up to 10,000 jobs/run). Automatic Cloudflare warm-up. Pay-per-event.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-sHcHvgeVt1XfeXI5N-42plidagku-images_%2826%29.png",
+    "category": "jobs",
+    "displayCategory": "Jobs",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 94,
+    "lastModified": "2026-11-19T16:20:00.987Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Tesco Scraper [$1.50/1K💰] | Clubcard Prices | Groceries",
+    "slug": "tesco-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/tesco-scraper",
+    "description": "Scrape Tesco UK & Ireland grocery products via Tesco's own public JSON/GraphQL APIs (no browser). Name, brand, pack size, EAN/barcode, shelf price, Clubcard price, multibuy promos, unit price, rating, availability, category path. Pay-per-event.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-U3rgQP0OV6eEqka7G-vvFajDvU7z-tesco-1-logo.png",
+    "category": "ecommerce",
+    "displayCategory": "E-commerce",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 51,
+    "lastModified": "2026-11-19T16:20:00.901Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
     "title": "Workable Jobs Scraper [$0.90/1K💰] | ATS Boards | Remote Jobs",
     "slug": "jobs-workable-scraper",
     "url": "https://apify.com/ahmed_jasarevic/jobs-workable-scraper",
@@ -6341,6 +6778,25 @@
     "totalUsers": 2,
     "totalRuns": 63,
     "lastModified": "2026-11-19T16:20:00.818Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Totaljobs Scraper [$0.90/1K💰] | UK Jobs | Salary Data",
+    "slug": "totaljobs-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/totaljobs-scraper",
+    "description": "Scrape UK job listings from totaljobs.com: title, company, location, salary band, contract type, posted/expiry dates, full description, geo and apply URL. Cheerio-based, no browser needed. Pay-per-event.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-fPJR6dr4qeMSgVbRk-W362DBgRwt-images_%288%29.jpg",
+    "category": "jobs",
+    "displayCategory": "Jobs",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 74,
+    "lastModified": "2026-11-19T16:20:00.765Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -6453,7 +6909,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 2,
-    "totalRuns": 84,
+    "totalRuns": 92,
     "lastModified": "2026-11-19T16:20:00.286Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -6548,7 +7004,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 2,
-    "totalRuns": 25,
+    "totalRuns": 26,
     "lastModified": "2026-11-19T16:19:59.952Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -6680,8 +7136,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 4,
-    "totalRuns": 251,
+    "totalUsers": 5,
+    "totalRuns": 254,
     "lastModified": "2026-11-19T16:19:59.444Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -6757,7 +7213,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 2,
-    "totalRuns": 153,
+    "totalRuns": 197,
     "lastModified": "2026-11-19T16:19:59.240Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -6946,8 +7402,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 5,
-    "totalRuns": 157,
+    "totalUsers": 6,
+    "totalRuns": 184,
     "lastModified": "2026-11-19T16:19:58.705Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -6987,25 +7443,6 @@
     "totalUsers": 3,
     "totalRuns": 127,
     "lastModified": "2026-11-19T16:19:58.510Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Property24 Scraper [Only $0.04💰] | SA House Prices | Rentals",
-    "slug": "property24-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/property24-scraper",
-    "description": "Extract Property24.com (South Africa) property data — for-sale, to-rent and bank repossessed listings with price ZAR, beds/baths, floor & erf size, suburb/city/province, GPS, levies & rates, photos, agent contacts and agency details. Export as JSON, CSV or Excel via API.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-thHt5PVAL8E5e6l5y-IS0WCKktp1-unnamed_%281%29.webp",
-    "category": "real_estate",
-    "displayCategory": "Real Estate",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 4,
-    "totalRuns": 83,
-    "lastModified": "2026-11-19T16:19:58.506Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -7136,8 +7573,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 48,
+    "totalUsers": 4,
+    "totalRuns": 49,
     "lastModified": "2026-11-19T16:19:58.102Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7174,8 +7611,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 30,
+    "totalUsers": 1,
+    "totalRuns": 31,
     "lastModified": "2026-11-19T16:19:57.866Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7212,8 +7649,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 87,
+    "totalUsers": 4,
+    "totalRuns": 88,
     "lastModified": "2026-11-19T16:19:57.856Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7289,7 +7726,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 2,
-    "totalRuns": 96,
+    "totalRuns": 108,
     "lastModified": "2026-11-19T16:19:57.657Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7365,27 +7802,8 @@
       "pricePerUnit": null
     },
     "totalUsers": 6,
-    "totalRuns": 94,
+    "totalRuns": 95,
     "lastModified": "2026-11-19T16:19:57.451Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Coolblue Scraper [Only $2] | NL/BE/DE | Price Monitoring",
-    "slug": "coolblue-nl-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/coolblue-nl-scraper",
-    "description": "Scrape Coolblue product data from Netherlands, Belgium and Germany. Get prices, discounts, stock status, ratings, reviews, pros/cons, specifications and images. Built for price monitoring, competitor analysis, catalog building and reseller research across three European markets.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-TI4myhpuTXAJw0Ziy-YiY6tGpru9-Logo-coolblue-500x500.jpg",
-    "category": "ecommerce",
-    "displayCategory": "E-commerce",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 4,
-    "totalRuns": 107,
-    "lastModified": "2026-11-19T16:19:57.436Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -7467,25 +7885,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "Galaxus Scraper [$1/1K💰] | Prices | Digitec | Product Data",
-    "slug": "galaxus-ch-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/galaxus-ch-scraper",
-    "description": "Scrape product prices and data from galaxus.ch and digitec.ch, Switzerland's #1 online store. Get CHF prices, ratings, specs, availability and price history for price monitoring and market research.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-odiDYLGCB6BCKe1Y9-yvu2KavAIe-unnamed_%2816%29.png",
-    "category": "ecommerce",
-    "displayCategory": "E-commerce",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 8,
-    "totalRuns": 86,
-    "lastModified": "2026-11-19T16:19:57.010Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "Total Wine Scraper [$3/1K💰] | Prices | Reviews | Stock Data",
     "slug": "total-wine-scraper",
     "url": "https://apify.com/ahmed_jasarevic/total-wine-scraper",
@@ -7516,8 +7915,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 4,
-    "totalRuns": 88,
+    "totalUsers": 5,
+    "totalRuns": 91,
     "lastModified": "2026-11-19T16:19:56.887Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7555,27 +7954,8 @@
       "pricePerUnit": null
     },
     "totalUsers": 6,
-    "totalRuns": 261,
+    "totalRuns": 267,
     "lastModified": "2026-11-19T16:19:56.571Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "USAJOBS Scraper [$0.9/1K] | Federal Jobs & Pay",
-    "slug": "usajobs-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/usajobs-scraper",
-    "description": "Collect USAJOBS federal job announcements. Get agencies, departments, salary ranges, GS pay grades, security clearance, remote and telework flags, hiring paths, occupational series, duty locations, duties and closing dates.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-AK8aafgFGGemhyqGm-zhuDjbpCXn-unnamed_%281%29.png",
-    "category": "jobs",
-    "displayCategory": "Jobs",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 11,
-    "totalRuns": 294,
-    "lastModified": "2026-11-19T16:19:56.457Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -7595,25 +7975,6 @@
     "totalUsers": 6,
     "totalRuns": 103,
     "lastModified": "2026-11-19T16:19:56.267Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Mouthshut Scraper [$3/1K💰] | India Reviews | Pros & Cons",
-    "slug": "mouthshut-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/mouthshut-scraper",
-    "description": "Scrape Mouthshut.com product ratings and customer reviews from India's largest review platform: MouthShut Score, star ratings, pros and cons, reviewer location and verified flags. Export JSON for reputation monitoring and India market research.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-az28KfooBehol1vnZ-UjUXxfafvu-images_%2811%29.jfif",
-    "category": "business",
-    "displayCategory": "Other",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 11,
-    "totalRuns": 135,
-    "lastModified": "2026-11-19T16:19:56.135Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -7649,8 +8010,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 7,
-    "totalRuns": 75,
+    "totalUsers": 9,
+    "totalRuns": 76,
     "lastModified": "2026-11-19T16:19:56.068Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7687,8 +8048,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 8,
-    "totalRuns": 80,
+    "totalUsers": 10,
+    "totalRuns": 81,
     "lastModified": "2026-11-19T16:19:55.868Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7763,8 +8124,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 5,
-    "totalRuns": 110,
+    "totalUsers": 6,
+    "totalRuns": 115,
     "lastModified": "2026-11-19T16:19:55.605Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7801,28 +8162,9 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 10,
-    "totalRuns": 706,
+    "totalUsers": 11,
+    "totalRuns": 707,
     "lastModified": "2026-11-19T16:19:55.080Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Justia Lawyer Scraper [Only $0.9/1K💰] | Leads | Legal Data",
-    "slug": "lawyers-justia-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/lawyers-justia-scraper",
-    "description": "Scrape lawyer profiles and attorney leads from the Justia Lawyer Directory: name, firm, phone, practice areas, Justia rating, peer reviews and credentials. For legal lead generation and law firm databases. From $0.0009 per lawyer.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-TqXzQaYmqfStVa4cM-uCEumQQMD2-justia_logo.jfif",
-    "category": "lead_generation",
-    "displayCategory": "Lead Generation",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 9,
-    "totalRuns": 134,
-    "lastModified": "2026-11-19T16:19:54.581Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -7839,28 +8181,9 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 12,
-    "totalRuns": 114,
+    "totalUsers": 14,
+    "totalRuns": 232,
     "lastModified": "2026-11-19T16:19:54.469Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Notino Scraper [$2.30/1K💰] | 27 Countries | Reviews",
-    "slug": "notino-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/notino-scraper",
-    "description": "Scrape Notino's beauty catalog from 27 country shops - products, brands, variants, prices, currency, ratings and customer reviews. Paste a search or brand URL and get the full result set. No browser needed. Built for price monitoring and market research.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-AYPCI4NacAfhS5Gff-VeSuTohxj2-notino2.png",
-    "category": "ecommerce",
-    "displayCategory": "E-commerce",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 15,
-    "totalRuns": 149,
-    "lastModified": "2026-11-19T16:19:54.397Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -7878,46 +8201,8 @@
       "pricePerUnit": null
     },
     "totalUsers": 18,
-    "totalRuns": 292,
+    "totalRuns": 293,
     "lastModified": "2026-11-19T16:19:53.971Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Roblox Username Checker [$0.005] | Bulk Check",
-    "slug": "roblox-username-checker",
-    "url": "https://apify.com/ahmed_jasarevic/roblox-username-checker",
-    "description": "Check Roblox usernames in bulk and get a clear available, taken or invalid verdict with reasons. Add public profiles, avatars and account details, or monitor names and trigger webhooks on changes.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-Gm1QARpaJ4rFizl8G-aC7J8g4QvP-Roblox_Logo_2025.png",
-    "category": "social_media",
-    "displayCategory": "Social Media",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 46,
-    "totalRuns": 407,
-    "lastModified": "2026-11-19T16:19:53.938Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Reviews.io Scraper [$5/1K] | Ratings & Replies",
-    "slug": "reviews-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/reviews-scraper",
-    "description": "Collect Reviews.io company profiles and customer reviews. Get company ratings, review counts, recommendation rates, authors, star ratings, exact dates, review text, verified-buyer status, helpful votes, photos and merchant replies.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-im2QvSPELFiXPBQIf-2Wx31EVy9q-images_%2824%29.png",
-    "category": "business",
-    "displayCategory": "Other",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 10,
-    "totalRuns": 126,
-    "lastModified": "2026-11-19T16:19:53.148Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -7934,28 +8219,9 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 1,
-    "totalRuns": 42,
+    "totalUsers": 2,
+    "totalRuns": 43,
     "lastModified": "2026-11-19T16:19:53.142Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "PropertyGuru Scraper [Only $0.85/1K💰] | SG/MY/TH | PSF | MRT",
-    "slug": "propertyguru-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/propertyguru-scraper",
-    "description": "Scrape PropertyGuru Group listings from propertyguru.com.sg, propertyguru.com.my and ddproperty.com: price, PSF, beds/baths, area, tenure, MRT, agent details and photos. Sale and rent across SG, MY and TH in one dataset, from $0.00085 per listing.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-gJQIw1POjcwt5hfBf-3PhzTxJhEp-images_%284%29.jfif",
-    "category": "real_estate",
-    "displayCategory": "Real Estate",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 10,
-    "totalRuns": 707,
-    "lastModified": "2026-11-19T16:19:52.885Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -7973,7 +8239,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 2,
-    "totalRuns": 163,
+    "totalRuns": 165,
     "lastModified": "2026-11-16T15:31:51.580Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -8010,8 +8276,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 1,
-    "totalRuns": 133,
+    "totalUsers": 2,
+    "totalRuns": 161,
     "lastModified": "2026-11-13T14:32:30.510Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -8049,7 +8315,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 15,
-    "totalRuns": 390,
+    "totalRuns": 398,
     "lastModified": "2026-11-10T10:21:11.210Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -8189,25 +8455,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "Linktree, Beacons & Bio Email Scraper: Extract Leads",
-    "slug": "linktree-beacons-bio-email-scraper-extract-leads",
-    "url": "https://apify.com/ahmed_jasarevic/linktree-beacons-bio-email-scraper-extract-leads",
-    "description": "Turn Linktree, Beacons and Bio URLs into real Email Leads. Scrape contact info, social handles, and affiliate links from Linktree, Beacons and influencers profiles automatically.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-3t8Np6SkOtweErTgg-THR6FmMABC-Avatar-Symbol-Canopy.png",
-    "category": "lead_generation",
-    "displayCategory": "Lead Generation",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 314,
-    "totalRuns": 115309,
-    "lastModified": "2026-10-25T16:57:26.532Z",
-    "rating": 5,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "AutoTrader UK Scraper [$0.75/1K💰] | Car Prices & Specs",
     "slug": "autotrader-scraper",
     "url": "https://apify.com/ahmed_jasarevic/autotrader-scraper",
@@ -8223,25 +8470,6 @@
     "totalRuns": 450,
     "lastModified": "2026-10-25T16:36:22.197Z",
     "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Crexi Scraper [💰$3.5/1K] | Commercial CRE | Broker Leads",
-    "slug": "crexi-property-broker-data-scraper-pro",
-    "url": "https://apify.com/ahmed_jasarevic/crexi-property-broker-data-scraper-pro",
-    "description": "Extract commercial real estate listings and broker data from Crexi for investment research and lead generation. Build CRE deal pipelines and broker contact datasets.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-5vaVcFMFnDyxcdtAU-MxB0p4rvmh-crexi.png",
-    "category": "real_estate",
-    "displayCategory": "Real Estate",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 74,
-    "totalRuns": 862,
-    "lastModified": "2026-10-25T16:34:22.659Z",
-    "rating": 5,
     "hasDeepDive": false,
     "deepDiveUrl": ""
   },
@@ -8884,8 +9112,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 10,
-    "totalRuns": 114,
+    "totalUsers": 11,
+    "totalRuns": 115,
     "lastModified": "2026-10-25T10:03:23.606Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -8960,8 +9188,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 116,
+    "totalUsers": 3,
+    "totalRuns": 118,
     "lastModified": "2026-10-25T09:29:19.208Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -9018,7 +9246,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 1,
-    "totalRuns": 225,
+    "totalRuns": 378,
     "lastModified": "2026-10-24T15:44:12.621Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -9036,28 +9264,47 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 7,
-    "totalRuns": 189,
+    "totalUsers": 8,
+    "totalRuns": 191,
     "lastModified": "2026-10-24T15:37:00.377Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
   },
   {
-    "title": "Trustpilot Scraper [$0.70/1K💰] | Reviews | Ratings",
-    "slug": "trustpilot-reviews-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/trustpilot-reviews-scraper",
-    "description": "Extract Trustpilot reviews, star ratings, business replies and company stats from any business profile. Filter by language, stars and date. Get trust scores, rating distributions and reviewer demographics for sentiment analysis, brand monitoring and competitive research.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-B9akQCfli7WwGs9cS-wDvavKdjGj-TRST.L-5ada9c92.png",
-    "category": "lead_generation",
-    "displayCategory": "Lead Generation",
+    "title": "Google News Scraper [$0.95/1K] | Articles",
+    "slug": "google-news-actor",
+    "url": "https://apify.com/ahmed_jasarevic/google-news-actor",
+    "description": "Collect Google News articles by keyword or topic. Get headlines, sources, snippets, links, domains, thumbnails, positions and UTC timestamps, filtered by timeframe and region for media monitoring.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-qsuricds1BW2lOyTD-Z2A6svmO7T-w8CfHDkQqezarqMod-actor-3Z6SK7F2WoPU3t2sg-gNSUr9uaBB-Phoenix_10_",
+    "category": "news",
+    "displayCategory": "News & Content",
     "pricing": {
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 1,
-    "totalRuns": 132,
-    "lastModified": "2026-10-24T09:55:10.293Z",
+    "totalUsers": 2,
+    "totalRuns": 208,
+    "lastModified": "2026-10-23T15:40:54.252Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Funda Business Scraper [$1.5/1K] | Commercial",
+    "slug": "funda-business-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/funda-business-scraper",
+    "description": "Collect Funda Business commercial property listings across the Netherlands. Get rents or sale terms, surfaces, floors, build year, energy labels, characteristics, photos and descriptions.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-xdUCQRZgfshr46ID7-P7SQ0gL5CL-ngn8vRESTkseyWE6p-actor-mqimEsdV7x9hERpby-vVdicHck67-fib.webp",
+    "category": "real_estate",
+    "displayCategory": "Real Estate",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 215,
+    "lastModified": "2026-10-23T15:40:47.274Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -9097,25 +9344,6 @@
     "totalRuns": 231,
     "lastModified": "2026-10-23T10:39:28.528Z",
     "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Linktree Lead Scraper [$5/1K] | Creator Profiles | Emails",
-    "slug": "linktree-advanced-lead-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/linktree-advanced-lead-scraper",
-    "description": "Collect Linktree creator profiles by category with public emails, social links, regular links, bios and verification status for outreach and research.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-Zg2Ba6hxjHDB3ZMu1-HocgzvHyPp-dtR7qnTbQrNiSCmj7-actor-3t8Np6SkOtweErTgg-THR6FmMABC-Avatar-Symb",
-    "category": "lead_generation",
-    "displayCategory": "Lead Generation",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 26,
-    "totalRuns": 231,
-    "lastModified": "2026-10-23T10:39:26.995Z",
-    "rating": 5,
     "hasDeepDive": false,
     "deepDiveUrl": ""
   },
@@ -9267,234 +9495,6 @@
     "totalUsers": 3,
     "totalRuns": 337,
     "lastModified": "2026-10-11T16:51:44.695Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "MyBuilder Scraper [$0.002💰] | Tradespeople | Reviews + Leads",
-    "slug": "mybuilder-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/mybuilder-scraper",
-    "description": "Scrape UK tradespeople from MyBuilder by trade and city: electricians, plumbers, builders. Get name, ratings, reviews, verified badges, services, LocalBusiness schema for trade lead generation. Pay per result.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-FufT2xZ48e7umcAtv-uzl8EhGHhT-images_%2817%29.png",
-    "category": "lead_generation",
-    "displayCategory": "Lead Generation",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 82,
-    "lastModified": "2026-09-14T18:28:43.045Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Facebook & Instagram Ads Library Scraper–Competitor Monitoring",
-    "slug": "meta-ads-library-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/meta-ads-library-scraper",
-    "description": "[$0.13/1K💰] Spy on any brand's Facebook & Instagram ads with no login or Meta API token. Scrape ad copy, creatives, CTA, landing pages, run dates and EU reach into 46-field JSON rows — and track new, edited and ended ads on a schedule.",
-    "imageUrl": "https://images.apifyusercontent.com/ljD_CaPPcEU0gCkfredOUHN6QEiK9vM1zkz1Kw8tGxM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vZHRSN3FuVGJRck5pU0NtajctYWN0b3ItcDRBQ3RqRVhOdjF4TGRPTkctczF6VjgwNmludC1pbWFnZXNfJTI4MTglMjkucG5n.webp",
-    "category": "research_markets_and_competitors",
-    "displayCategory": "Other",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 11,
-    "totalRuns": 111,
-    "lastModified": null,
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "X Quotes & Reposts Scraper 💰 From $0.10/1K | Retweeters",
-    "slug": "x-quotes-reposts-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/x-quotes-reposts-scraper",
-    "description": "Scrape every quote tweet and reposting account for any X post: author profile, follower counts, engagement, text and media. Runs over plain HTTP with no browser, using your own burner-account session.",
-    "imageUrl": "https://images.apifyusercontent.com/qY9s9hAoEvmm88y7i0yeOFrvJ4e-Y0n3vX6AS7oYuD4/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vZHRSN3FuVGJRck5pU0NtajctYWN0b3ItOUx4dTZpVjhmaUlOTnFnUUstREM4bHNkTzdyWi1pbWFnZXNfJTI4MzUlMjkucG5n.webp",
-    "category": "brand_monitoring",
-    "displayCategory": "Other",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 6,
-    "totalRuns": 140,
-    "lastModified": null,
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Funda Business Scraper [$1.5/1K] | Commercial",
-    "slug": "funda-business-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/funda-business-scraper",
-    "description": "Collect Funda Business commercial property listings across the Netherlands. Get rents or sale terms, surfaces, floors, build year, energy labels, characteristics, photos and descriptions.",
-    "imageUrl": "https://images.apifyusercontent.com/nrartctdm2ra77uZi69yxf0mmn7PImjndgasQ-Y454Q/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vZHRSN3FuVGJRck5pU0NtajctYWN0b3IteGRVQ1FSWmdmc2hyNDZJRDctUDdTUTBnTDVDTC1uZ244dlJFU1Rrc2V5V0U2cC1hY3Rvci1tcWltRXNkVjd4OWhFUnBieS12VmRpY0hjazY3LWZpYi53ZWJw.webp",
-    "category": "collect_and_distribute_content",
-    "displayCategory": "Real Estate",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 215,
-    "lastModified": null,
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Google News Scraper [$0.95/1K] | Articles",
-    "slug": "google-news-actor",
-    "url": "https://apify.com/ahmed_jasarevic/google-news-actor",
-    "description": "Collect Google News articles by keyword or topic. Get headlines, sources, snippets, links, domains, thumbnails, positions and UTC timestamps, filtered by timeframe and region for media monitoring.",
-    "imageUrl": "https://images.apifyusercontent.com/SbfIHGcoomLhUfvmxc9KNzG4zD16MgtJOGghb-a5xG0/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vZHRSN3FuVGJRck5pU0NtajctYWN0b3ItcXN1cmljZHMxQlcybE95VEQtWjJBNnN2bU83VC13OENmSERrUXFlemFycU1vZC1hY3Rvci0zWjZTSzdGMldvUFUzdDJzZy1nTlNVcjl1YUJCLVBob2VuaXhfMTBf.webp",
-    "category": "collect_and_distribute_content",
-    "displayCategory": "News & Content",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 208,
-    "lastModified": null,
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "CV-Library Scraper [$1/1K💰] | UK Jobs | Salary Data",
-    "slug": "cv-library-co-uk-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/cv-library-co-uk-scraper",
-    "description": "Scrape UK job listings from cv-library.co.uk: titles, companies, locations + geo-coordinates, parsed salaries, contract types, dates, full descriptions and apply URLs (up to 10,000 jobs/run). Automatic Cloudflare warm-up. Pay-per-event.",
-    "imageUrl": "https://images.apifyusercontent.com/ddBYX3g9KObNxnvh_tVuyhAeYYVE1kgDWzSO3dn33Xo/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vZHRSN3FuVGJRck5pU0NtajctYWN0b3Itc0hjSHZnZVZ0MVhmZVhJNU4tNDJwbGlkYWdrdS1pbWFnZXNfJTI4MjYlMjkucG5n.webp",
-    "category": "collect_and_distribute_content",
-    "displayCategory": "Jobs",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 94,
-    "lastModified": null,
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Made-in-China Scraper [Only $0.95/1K💰] | Suppliers | FOB | MOQ",
-    "slug": "made-in-china-com-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/made-in-china-com-scraper",
-    "description": "Scrape Made-in-China.com B2B products and suppliers - product name, FOB price range, MOQ, specs, images, supplier company profile, business type, member tier and audited status. Build China sourcing shortlists and price data with no login.",
-    "imageUrl": "https://images.apifyusercontent.com/5RBgN_3FOmJ7VSrp1YEccRK054lr9hLDYP9ymR8MTcM/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vZHRSN3FuVGJRck5pU0NtajctYWN0b3ItaXMzbnN6TXFlWGNydDd2MGMtVDdRb1A3OVFyTy1pbWFnZXNfJTI4MzYlMjkucG5n.webp",
-    "category": "research_markets_and_competitors",
-    "displayCategory": "Other",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 36,
-    "lastModified": null,
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Totaljobs Scraper [$0.90/1K💰] | UK Jobs | Salary Data",
-    "slug": "totaljobs-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/totaljobs-scraper",
-    "description": "Scrape UK job listings from totaljobs.com: title, company, location, salary band, contract type, posted/expiry dates, full description, geo and apply URL. Cheerio-based, no browser needed. Pay-per-event.",
-    "imageUrl": "https://images.apifyusercontent.com/O8X-o6WQEDNoQKddPGacDhiTtYSMVM2ffQn3KUiUjBk/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vZHRSN3FuVGJRck5pU0NtajctYWN0b3ItZlBKUjZkcjRxZU1TZ1ZiUmstVzM2MkRCZ1J3dC1pbWFnZXNfJTI4OCUyOS5qcGc.webp",
-    "category": "generate_leads",
-    "displayCategory": "Jobs",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 74,
-    "lastModified": null,
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Tesco Scraper [$1.50/1K💰] | Clubcard Prices | Groceries",
-    "slug": "tesco-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/tesco-scraper",
-    "description": "Scrape Tesco UK & Ireland grocery products via Tesco's own public JSON/GraphQL APIs (no browser). Name, brand, pack size, EAN/barcode, shelf price, Clubcard price, multibuy promos, unit price, rating, availability, category path. Pay-per-event.",
-    "imageUrl": "https://images.apifyusercontent.com/WTZBLYg-9L-pivr1dN_P_LvAWlFpVRS4Axw0_EnaqJE/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vZHRSN3FuVGJRck5pU0NtajctYWN0b3ItVTNyZ1FQME9WNmVFcWthN0ctdnZGYWpEdlU3ei10ZXNjby0xLWxvZ28ucG5n.webp",
-    "category": "track_products_and_prices",
-    "displayCategory": "Other",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 51,
-    "lastModified": null,
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Practo Scraper [$0.95/1K💰] | Doctor Data & Patient Reviews",
-    "slug": "practo-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/practo-scraper",
-    "description": "Build an India doctor database from Practo.com - qualifications, experience, consultation fee, recommendation %, clinic address, geo, services and medical council registration, plus a separate patient-stories dataset.",
-    "imageUrl": "https://images.apifyusercontent.com/b_ebkc3isMB33EiCQPcH7XekYLkR7Sltcs6vGYih7DI/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vZHRSN3FuVGJRck5pU0NtajctYWN0b3ItU1N2TUt0cE5menVWYVpYNnMtODd3Qmo3aldadC1pbWFnZXNfJTI4OCUyOS5wbmc.webp",
-    "category": "generate_leads",
-    "displayCategory": "Other",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 56,
-    "lastModified": null,
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Foundit Scraper [$2.50/1K💰] | India Jobs & Salary Data",
-    "slug": "foundit-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/foundit-scraper",
-    "description": "Build an India job database from Foundit (formerly Monster India) - title, company, city, INR salary, experience band, skills, taxonomy, full description and apply URL. Two-stage run, no browser.",
-    "imageUrl": "https://images.apifyusercontent.com/19vFh1TNcQWCVc3Q_9wHUV3DH0VsjDB90W1jghLbL4w/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vZHRSN3FuVGJRck5pU0NtajctYWN0b3Itb3VORmdLeEtGWWl6bmc3Umgtc3JRWmx2Z2tzdi1pbWFnZXNfJTI4MTElMjkucG5n.webp",
-    "category": "research_markets_and_competitors",
-    "displayCategory": "Jobs",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 50,
-    "lastModified": null,
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Newegg Scraper [$0.85/1K💰] | Prices, Sellers & Stock Data",
-    "slug": "newegg-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/newegg-scraper",
-    "description": "Scrape Newegg search, category and product data - price, list price, promo codes, eggs rating, stock quantity, Newegg-vs-marketplace seller, shipping cost, brand and model. Uses Newegg's own API, no browser.",
-    "imageUrl": "https://images.apifyusercontent.com/Jg77vC6lqeP9lLmLb7BzJKfVYPy74OhoU6TgyogyL-k/rs:fill:76:76/cb:1/aHR0cHM6Ly9hcGlmeS1pbWFnZS11cGxvYWRzLXByb2QuczMudXMtZWFzdC0xLmFtYXpvbmF3cy5jb20vZHRSN3FuVGJRck5pU0NtajctYWN0b3ItQjZQamtlZm5VT1F3V2k1THgtd1EyZEpRR2hKcC1pbWFnZXMuanBn.webp",
-    "category": "research_markets_and_competitors",
-    "displayCategory": "Finance",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 54,
-    "lastModified": null,
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
