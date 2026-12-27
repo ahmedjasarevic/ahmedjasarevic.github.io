@@ -1,9 +1,142 @@
 [
   {
-    "title": "Instagram Highlights Scraper [Only $2💰] | Stories | No Login",
+    "title": "Facebook Pages & Profiles Scraper [$1.50/1K💰]",
+    "slug": "facebook-pages-profiles-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/facebook-pages-profiles-scraper",
+    "description": "Scrape public Facebook Pages and Profiles for names, categories, followers, contact details, addresses, ratings, hours, photos and verification data. $1.50 per 1,000 results.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-hPHJqc073NwielUDm-zH5csD4zpr-Facebook_logo_%28square%29.png",
+    "category": "social_media",
+    "displayCategory": "Social Media",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 2,
+    "totalRuns": 104,
+    "lastModified": "2026-12-26T20:03:56.230Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "ZipRecruiter Scraper [Only $0.95/1k💰] | Salary | Remote Jobs",
+    "slug": "ziprecruiter-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/ziprecruiter-scraper",
+    "description": "Scrape ZipRecruiter job listings without an API: titles, companies, salary ranges, remote/hybrid flags, employment types and full descriptions. For salary benchmarking, hiring trend monitoring and job-board aggregation.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-XO6A4d8fHn9q54heD-rpZq3iM39m-ngn8vRESTkseyWE6p-actor-78akVhKqjDtMKtIfv-uqz60TsksG-ziprecruite",
+    "category": "jobs",
+    "displayCategory": "Jobs",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 3,
+    "totalRuns": 1299,
+    "lastModified": "2026-12-23T15:22:51.166Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "YouTube Video Downloader — MP4, MP3, 4K, Subtitles, Playlists",
+    "slug": "yt-audio-extractor",
+    "url": "https://apify.com/ahmed_jasarevic/yt-audio-extractor",
+    "description": "YouTube Video & Audio Downloader: MP4 (144p–2160p) or MP3, M4A, WebM, FLAC, WAV, Ogg or ALAC. Bulk URLs, playlists and channels; subtitles, transcripts, inline exports, metadata-only mode, trimming and S3/Azure/GCS delivery. Residential proxy included; failed downloads are free.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-RNiOfPiTUDr8ZRrY7-mBxJfAdv7q-youtube-logo-youtube-icon-transparent-free-png.png",
+    "category": "videos",
+    "displayCategory": "Social Media",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 44,
+    "totalRuns": 309,
+    "lastModified": "2026-12-23T11:11:52.688Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Twitter (X) Quotes & Reposts Scraper  | 💰 From $0.10/1K",
+    "slug": "x-quotes-reposts-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/x-quotes-reposts-scraper",
+    "description": "💰 From $0.10/1K Scrape every quote tweet and reposting account for any Twitter (X) post: author profile, follower counts, engagement, text and media. Runs over plain HTTP with no browser, using your own burner-account session.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-9Lxu6iV8fiINNqgQK-DC8lsdO7rZ-images_%2835%29.png",
+    "category": "social_media",
+    "displayCategory": "Social Media",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 6,
+    "totalRuns": 156,
+    "lastModified": "2026-12-21T17:12:52.023Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Pinterest Scraper [$1/1K] — Pins, Search & Trends",
+    "slug": "pinterest-scraper",
+    "url": "https://apify.com/ahmed_jasarevic/pinterest-scraper",
+    "description": "Pinterest scraper for public pins, keyword search, boards, profiles, ideas, comments, product data and Trends — no login or cookies. Multi-URL and keyword modes, filters, scheduled watch, compact/flattened JSON or CSV. From $1 per 1,000 results.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-G74sOP9OBq8Pmp53g-3Zy13ZLZ3e-Pinterest-logo.png",
+    "category": "seo_tools",
+    "displayCategory": "Social Media",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 7,
+    "totalRuns": 385,
+    "lastModified": "2026-12-21T15:41:48.150Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Amazon FBA Seller Leads [💰$3/1K] | Emails, Phones & VAT",
+    "slug": "amazon-seller-leads",
+    "url": "https://apify.com/ahmed_jasarevic/amazon-seller-leads",
+    "description": "[💰$3/1K] Turn Amazon searches, bestsellers or product URLs into third-party seller leads: business name, address, email, phone, VAT, trade register, ratings and storefronts across 18 marketplaces. Missing emails enriched from public company websites.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-QJ1k5lcb4NamoPSzc-AEAHz0gzuD-Amazon_icon.png",
+    "category": "uncategorized",
+    "displayCategory": "Lead Generation",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 3,
+    "totalRuns": 89,
+    "lastModified": "2026-12-21T12:26:53.101Z",
+    "rating": 0,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Linktree & Beacons Email Scraper — Creator Leads",
+    "slug": "linktree-beacons-bio-email-scraper-extract-leads",
+    "url": "https://apify.com/ahmed_jasarevic/linktree-beacons-bio-email-scraper-extract-leads",
+    "description": "Turn Linktree, Beacons and other public bio-link URLs into creator lead lists with emails, social handles and affiliate links. Paste profile URLs or browse by category and export normalized profile rows as JSON/CSV via API, built for influencer outreach and creator discovery.",
+    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-3t8Np6SkOtweErTgg-THR6FmMABC-Avatar-Symbol-Canopy.png",
+    "category": "lead_generation",
+    "displayCategory": "Lead Generation",
+    "pricing": {
+      "model": "pay-per-event",
+      "pricePerUnit": null
+    },
+    "totalUsers": 321,
+    "totalRuns": 121165,
+    "lastModified": "2026-12-21T12:24:00.167Z",
+    "rating": 4.999999999999999,
+    "hasDeepDive": false,
+    "deepDiveUrl": ""
+  },
+  {
+    "title": "Instagram Stories, Highlights & Downloads Scraper — No Login",
     "slug": "instagram-highlights-guest-scraper",
     "url": "https://apify.com/ahmed_jasarevic/instagram-highlights-guest-scraper",
-    "description": "Scrape public Instagram highlights without login and active 24h stories (guest best effort; reliable with optional session cookie): media URLs, captions, hashtags, mentions, links, locations, music, covers and permanent downloads. Clean JSON at $2 per 1,000 results.",
+    "description": "Instagram Stories & Highlights Scraper — pull active stories and permanent highlights from any public account. Image & video URLs, media type, timestamps, music, and highlight titles. Optional permanent file download. No login for highlights. Stories, highlights, or both. JSON/CSV/Excel.",
     "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-c2ceIguWQmumKfGIo-6EQxh8TCrO-images_%289%29.jpg",
     "category": "social_media",
     "displayCategory": "Social Media",
@@ -12,8 +145,8 @@
       "pricePerUnit": null
     },
     "totalUsers": 1,
-    "totalRuns": 59,
-    "lastModified": "2026-12-19T16:10:05.236Z",
+    "totalRuns": 80,
+    "lastModified": "2026-12-21T10:20:40.609Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -30,8 +163,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 1,
-    "totalRuns": 117,
+    "totalUsers": 2,
+    "totalRuns": 118,
     "lastModified": "2026-12-19T15:50:17.596Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -50,7 +183,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 13,
-    "totalRuns": 223,
+    "totalRuns": 230,
     "lastModified": "2026-12-19T15:27:41.945Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -68,8 +201,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 27,
-    "totalRuns": 2278,
+    "totalUsers": 28,
+    "totalRuns": 2945,
     "lastModified": "2026-12-19T15:26:23.297Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -106,8 +239,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 60,
-    "totalRuns": 2330,
+    "totalUsers": 65,
+    "totalRuns": 2511,
     "lastModified": "2026-12-19T15:12:15.778Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -126,7 +259,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 2,
-    "totalRuns": 163,
+    "totalRuns": 164,
     "lastModified": "2026-12-19T15:10:58.900Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -163,8 +296,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 1,
-    "totalRuns": 10,
+    "totalUsers": 2,
+    "totalRuns": 27,
     "lastModified": "2026-12-19T15:08:42.570Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -186,25 +319,6 @@
     "totalRuns": 18,
     "lastModified": "2026-12-19T14:59:34.091Z",
     "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Linktree & Beacons Email Scraper — Creator Leads",
-    "slug": "linktree-beacons-bio-email-scraper-extract-leads",
-    "url": "https://apify.com/ahmed_jasarevic/linktree-beacons-bio-email-scraper-extract-leads",
-    "description": "Turn Linktree, Beacons and other public bio-link URLs into creator lead lists with emails, social handles and affiliate links. Paste profile URLs or browse by category and export normalized profile rows as JSON/CSV via API, built for influencer outreach and creator discovery.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-3t8Np6SkOtweErTgg-THR6FmMABC-Avatar-Symbol-Canopy.png",
-    "category": "lead_generation",
-    "displayCategory": "Lead Generation",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 318,
-    "totalRuns": 120914,
-    "lastModified": "2026-12-19T14:44:05.997Z",
-    "rating": 5,
     "hasDeepDive": false,
     "deepDiveUrl": ""
   },
@@ -259,7 +373,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 74,
-    "totalRuns": 868,
+    "totalRuns": 875,
     "lastModified": "2026-12-18T23:39:06.691Z",
     "rating": 5,
     "hasDeepDive": false,
@@ -372,8 +486,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 231,
-    "totalRuns": 27989,
+    "totalUsers": 241,
+    "totalRuns": 28003,
     "lastModified": "2026-12-18T23:38:50.860Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -619,8 +733,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 6,
-    "totalRuns": 115,
+    "totalUsers": 7,
+    "totalRuns": 116,
     "lastModified": "2026-12-18T23:32:47.539Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -638,8 +752,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 47,
-    "totalRuns": 408,
+    "totalUsers": 49,
+    "totalRuns": 430,
     "lastModified": "2026-12-18T23:32:47.474Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -657,8 +771,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 9,
-    "totalRuns": 84,
+    "totalUsers": 12,
+    "totalRuns": 88,
     "lastModified": "2026-12-18T23:32:30.402Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -677,7 +791,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 15,
-    "totalRuns": 649,
+    "totalRuns": 703,
     "lastModified": "2026-12-18T23:32:30.366Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -696,7 +810,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 8,
-    "totalRuns": 578,
+    "totalRuns": 592,
     "lastModified": "2026-12-18T23:32:14.350Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -714,8 +828,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 10,
-    "totalRuns": 203,
+    "totalUsers": 13,
+    "totalRuns": 238,
     "lastModified": "2026-12-18T23:32:14.313Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -734,7 +848,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 12,
-    "totalRuns": 134,
+    "totalRuns": 140,
     "lastModified": "2026-12-18T23:32:14.011Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -752,8 +866,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 10,
-    "totalRuns": 820,
+    "totalUsers": 11,
+    "totalRuns": 873,
     "lastModified": "2026-12-18T23:32:13.485Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -771,8 +885,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 7,
-    "totalRuns": 458,
+    "totalUsers": 8,
+    "totalRuns": 489,
     "lastModified": "2026-12-18T23:31:56.301Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -809,8 +923,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 13,
-    "totalRuns": 187,
+    "totalUsers": 14,
+    "totalRuns": 231,
     "lastModified": "2026-12-18T23:31:40.525Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -847,8 +961,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 15,
-    "totalRuns": 110,
+    "totalUsers": 16,
+    "totalRuns": 113,
     "lastModified": "2026-12-18T23:31:39.981Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -867,7 +981,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 17,
-    "totalRuns": 153,
+    "totalRuns": 157,
     "lastModified": "2026-12-18T23:31:39.499Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -885,8 +999,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 35,
-    "totalRuns": 6665,
+    "totalUsers": 37,
+    "totalRuns": 6691,
     "lastModified": "2026-12-18T23:31:22.892Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -904,8 +1018,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 14,
-    "totalRuns": 355,
+    "totalUsers": 15,
+    "totalRuns": 424,
     "lastModified": "2026-12-18T23:31:22.889Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -923,8 +1037,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 21,
-    "totalRuns": 462,
+    "totalUsers": 24,
+    "totalRuns": 475,
     "lastModified": "2026-12-18T23:31:06.824Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -961,8 +1075,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 33,
-    "totalRuns": 1082,
+    "totalUsers": 34,
+    "totalRuns": 1094,
     "lastModified": "2026-12-18T23:31:06.349Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -980,28 +1094,9 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 68,
-    "totalRuns": 580,
+    "totalUsers": 73,
+    "totalRuns": 593,
     "lastModified": "2026-12-18T23:30:47.020Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "YouTube to MP3 Downloader — Bulk Audio, MP3/M4A/WAV",
-    "slug": "yt-audio-extractor",
-    "url": "https://apify.com/ahmed_jasarevic/yt-audio-extractor",
-    "description": "From $0.12 per delivered track. Download audio from public YouTube and YouTube Music links in MP3, M4A, WebM, FLAC, WAV, Ogg Vorbis or ALAC, preserving native quality where YouTube provides it.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-RNiOfPiTUDr8ZRrY7-mBxJfAdv7q-youtube-logo-youtube-icon-transparent-free-png.png",
-    "category": "videos",
-    "displayCategory": "Social Media",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 42,
-    "totalRuns": 206,
-    "lastModified": "2026-12-18T23:30:30.720Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -1018,29 +1113,10 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 137,
-    "totalRuns": 2262,
+    "totalUsers": 140,
+    "totalRuns": 2284,
     "lastModified": "2026-12-18T23:30:30.570Z",
     "rating": 5,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Twitter (X) Quotes & Reposts Scraper  | 💰 From $0.10/1K",
-    "slug": "x-quotes-reposts-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/x-quotes-reposts-scraper",
-    "description": "💰 From $0.10/1K Scrape every quote tweet and reposting account for any Twitter (X) post: author profile, follower counts, engagement, text and media. Runs over plain HTTP with no browser, using your own burner-account session.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-9Lxu6iV8fiINNqgQK-DC8lsdO7rZ-images_%2835%29.png",
-    "category": "social_media",
-    "displayCategory": "Social Media",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 6,
-    "totalRuns": 147,
-    "lastModified": "2026-12-18T17:32:45.703Z",
-    "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
   },
@@ -1323,7 +1399,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 11,
-    "totalRuns": 136,
+    "totalRuns": 140,
     "lastModified": "2026-11-28T16:58:39.343Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1360,8 +1436,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 7,
-    "totalRuns": 242,
+    "totalUsers": 8,
+    "totalRuns": 246,
     "lastModified": "2026-11-28T16:58:33.432Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1437,7 +1513,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 21,
-    "totalRuns": 266,
+    "totalRuns": 273,
     "lastModified": "2026-11-28T16:51:31.633Z",
     "rating": 5,
     "hasDeepDive": false,
@@ -1456,7 +1532,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 26,
-    "totalRuns": 802,
+    "totalRuns": 813,
     "lastModified": "2026-11-28T16:51:30.558Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1474,8 +1550,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 25,
-    "totalRuns": 299,
+    "totalUsers": 26,
+    "totalRuns": 300,
     "lastModified": "2026-11-28T16:51:29.335Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1513,7 +1589,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 24,
-    "totalRuns": 384,
+    "totalRuns": 385,
     "lastModified": "2026-11-28T16:51:27.340Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1532,7 +1608,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 27,
-    "totalRuns": 357,
+    "totalRuns": 359,
     "lastModified": "2026-11-28T16:51:24.994Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1550,8 +1626,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 6,
-    "totalRuns": 70,
+    "totalUsers": 7,
+    "totalRuns": 73,
     "lastModified": "2026-11-28T16:23:24.890Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1588,8 +1664,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 9,
-    "totalRuns": 239,
+    "totalUsers": 10,
+    "totalRuns": 240,
     "lastModified": "2026-11-28T16:23:23.088Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1854,8 +1930,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 8,
-    "totalRuns": 80,
+    "totalUsers": 10,
+    "totalRuns": 88,
     "lastModified": "2026-11-28T16:13:28.901Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1873,8 +1949,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 291,
+    "totalUsers": 7,
+    "totalRuns": 327,
     "lastModified": "2026-11-28T16:13:27.847Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1911,8 +1987,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 22,
-    "totalRuns": 142,
+    "totalUsers": 24,
+    "totalRuns": 144,
     "lastModified": "2026-11-28T16:07:50.021Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -1949,8 +2025,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 6,
-    "totalRuns": 456,
+    "totalUsers": 8,
+    "totalRuns": 508,
     "lastModified": "2026-11-28T16:07:43.600Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2006,8 +2082,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 182,
+    "totalUsers": 3,
+    "totalRuns": 183,
     "lastModified": "2026-11-28T16:07:38.683Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2026,7 +2102,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 3,
-    "totalRuns": 371,
+    "totalRuns": 372,
     "lastModified": "2026-11-28T16:07:37.449Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2044,8 +2120,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 10,
-    "totalRuns": 181,
+    "totalUsers": 11,
+    "totalRuns": 182,
     "lastModified": "2026-11-28T16:00:45.473Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2273,7 +2349,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 3,
-    "totalRuns": 87,
+    "totalRuns": 94,
     "lastModified": "2026-11-28T15:48:19.892Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2386,8 +2462,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 73,
+    "totalUsers": 3,
+    "totalRuns": 74,
     "lastModified": "2026-11-28T15:24:14.984Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2425,7 +2501,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 9,
-    "totalRuns": 136,
+    "totalRuns": 137,
     "lastModified": "2026-11-28T15:24:11.330Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2500,8 +2576,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 6,
-    "totalRuns": 104,
+    "totalUsers": 7,
+    "totalRuns": 110,
     "lastModified": "2026-11-28T15:24:05.943Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2519,28 +2595,9 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 38,
-    "totalRuns": 561,
+    "totalUsers": 39,
+    "totalRuns": 562,
     "lastModified": "2026-11-28T15:19:01.257Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Amazon FBA Seller Leads [💰$3/1K] | Emails, Phones & VAT",
-    "slug": "amazon-seller-leads",
-    "url": "https://apify.com/ahmed_jasarevic/amazon-seller-leads",
-    "description": "[💰$3/1K] Turn Amazon searches, bestsellers or product URLs into third-party seller leads: business name, address, email, phone, VAT, trade register, ratings and storefronts across 18 marketplaces. Missing emails enriched from public company websites.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-QJ1k5lcb4NamoPSzc-AEAHz0gzuD-Amazon_icon.png",
-    "category": "uncategorized",
-    "displayCategory": "Lead Generation",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 68,
-    "lastModified": "2026-11-28T15:18:59.999Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -2596,7 +2653,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 3,
-    "totalRuns": 1077,
+    "totalRuns": 1197,
     "lastModified": "2026-11-27T19:08:43.980Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -2671,8 +2728,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 1,
-    "totalRuns": 56,
+    "totalUsers": 2,
+    "totalRuns": 57,
     "lastModified": "2026-11-27T19:06:42.555Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3052,7 +3109,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 6,
-    "totalRuns": 191,
+    "totalRuns": 204,
     "lastModified": "2026-11-19T16:20:14.069Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3261,7 +3318,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 4,
-    "totalRuns": 65,
+    "totalRuns": 70,
     "lastModified": "2026-11-19T16:20:12.355Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3337,7 +3394,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 5,
-    "totalRuns": 252,
+    "totalRuns": 262,
     "lastModified": "2026-11-19T16:20:12.047Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3355,8 +3412,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 4,
-    "totalRuns": 132,
+    "totalUsers": 5,
+    "totalRuns": 135,
     "lastModified": "2026-11-19T16:20:11.976Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3431,8 +3488,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 12,
+    "totalUsers": 3,
+    "totalRuns": 14,
     "lastModified": "2026-11-19T16:20:11.541Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3451,7 +3508,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 2,
-    "totalRuns": 15,
+    "totalRuns": 16,
     "lastModified": "2026-11-19T16:20:11.475Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3811,8 +3868,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 46,
+    "totalUsers": 3,
+    "totalRuns": 47,
     "lastModified": "2026-11-19T16:20:10.361Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3888,7 +3945,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 6,
-    "totalRuns": 101,
+    "totalRuns": 115,
     "lastModified": "2026-11-19T16:20:10.038Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -3906,8 +3963,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 129,
+    "totalUsers": 1,
+    "totalRuns": 131,
     "lastModified": "2026-11-19T16:20:09.961Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -4021,7 +4078,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 1,
-    "totalRuns": 76,
+    "totalRuns": 78,
     "lastModified": "2026-11-19T16:20:09.632Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -4096,8 +4153,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 59,
+    "totalUsers": 1,
+    "totalRuns": 60,
     "lastModified": "2026-11-19T16:20:09.300Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -4115,8 +4172,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 1,
-    "totalRuns": 86,
+    "totalUsers": 2,
+    "totalRuns": 87,
     "lastModified": "2026-11-19T16:20:09.238Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -4172,8 +4229,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 54,
+    "totalUsers": 3,
+    "totalRuns": 55,
     "lastModified": "2026-11-19T16:20:09.100Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -4408,25 +4465,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "ZipRecruiter Scraper [Only $0.95/1k💰] | Salary | Remote Jobs",
-    "slug": "ziprecruiter-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/ziprecruiter-scraper",
-    "description": "Scrape ZipRecruiter job listings without an API: titles, companies, salary ranges, remote/hybrid flags, employment types and full descriptions. For salary benchmarking, hiring trend monitoring and job-board aggregation.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-XO6A4d8fHn9q54heD-rpZq3iM39m-ngn8vRESTkseyWE6p-actor-78akVhKqjDtMKtIfv-uqz60TsksG-ziprecruite",
-    "category": "jobs",
-    "displayCategory": "Jobs",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 1054,
-    "lastModified": "2026-11-19T16:20:08.359Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "MagicBricks Scraper [Only $1/1k] | Price Monitoring | RERA Data",
     "slug": "magicbricks-scraper",
     "url": "https://apify.com/ahmed_jasarevic/magicbricks-scraper",
@@ -4514,8 +4552,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 99,
+    "totalUsers": 3,
+    "totalRuns": 100,
     "lastModified": "2026-11-19T16:20:07.996Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -4552,8 +4590,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 122,
+    "totalUsers": 3,
+    "totalRuns": 123,
     "lastModified": "2026-11-19T16:20:07.968Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -4742,8 +4780,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 68,
+    "totalUsers": 3,
+    "totalRuns": 69,
     "lastModified": "2026-11-19T16:20:07.190Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -5141,8 +5179,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 1,
-    "totalRuns": 81,
+    "totalUsers": 2,
+    "totalRuns": 87,
     "lastModified": "2026-11-19T16:20:05.786Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -5255,8 +5293,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 5,
-    "totalRuns": 52,
+    "totalUsers": 6,
+    "totalRuns": 53,
     "lastModified": "2026-11-19T16:20:05.385Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -5388,8 +5426,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 19,
+    "totalUsers": 3,
+    "totalRuns": 30,
     "lastModified": "2026-11-19T16:20:05.058Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -5559,8 +5597,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 6,
-    "totalRuns": 58,
+    "totalUsers": 7,
+    "totalRuns": 64,
     "lastModified": "2026-11-19T16:20:04.510Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -5673,8 +5711,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 5,
-    "totalRuns": 75,
+    "totalUsers": 6,
+    "totalRuns": 77,
     "lastModified": "2026-11-19T16:20:04.288Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -5806,8 +5844,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 32,
+    "totalUsers": 1,
+    "totalRuns": 33,
     "lastModified": "2026-11-19T16:20:03.793Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -5966,25 +6004,6 @@
     "deepDiveUrl": ""
   },
   {
-    "title": "Facebook Pages & Profiles Scraper [$7/1K💰]",
-    "slug": "facebook-pages-profiles-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/facebook-pages-profiles-scraper",
-    "description": "Scrape public Facebook Pages and Profiles for names, categories, followers, contact details, addresses, ratings, hours, photos and verification data. $7 per 1,000 results.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-hPHJqc073NwielUDm-zH5csD4zpr-Facebook_logo_%28square%29.png",
-    "category": "social_media",
-    "displayCategory": "Social Media",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 2,
-    "totalRuns": 32,
-    "lastModified": "2026-11-19T16:20:03.395Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
     "title": "Vestiaire Scraper [$0.90/1K💰] | Luxury Resale",
     "slug": "vestiaire-scraper",
     "url": "https://apify.com/ahmed_jasarevic/vestiaire-scraper",
@@ -6034,8 +6053,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 26,
+    "totalUsers": 3,
+    "totalRuns": 27,
     "lastModified": "2026-11-19T16:20:03.053Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -6262,8 +6281,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 1,
-    "totalRuns": 465,
+    "totalUsers": 2,
+    "totalRuns": 466,
     "lastModified": "2026-11-19T16:20:02.451Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -6281,8 +6300,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 1,
-    "totalRuns": 64,
+    "totalUsers": 2,
+    "totalRuns": 67,
     "lastModified": "2026-11-19T16:20:02.412Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -6376,8 +6395,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 59,
+    "totalUsers": 3,
+    "totalRuns": 60,
     "lastModified": "2026-11-19T16:20:02.094Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -6510,7 +6529,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 1,
-    "totalRuns": 72,
+    "totalRuns": 82,
     "lastModified": "2026-11-19T16:20:01.602Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -6624,7 +6643,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 1,
-    "totalRuns": 647,
+    "totalRuns": 671,
     "lastModified": "2026-11-19T16:20:01.226Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -6737,8 +6756,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 51,
+    "totalUsers": 1,
+    "totalRuns": 52,
     "lastModified": "2026-11-19T16:20:00.901Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -6756,8 +6775,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 47,
+    "totalUsers": 3,
+    "totalRuns": 50,
     "lastModified": "2026-11-19T16:20:00.869Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -6908,8 +6927,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 92,
+    "totalUsers": 4,
+    "totalRuns": 95,
     "lastModified": "2026-11-19T16:20:00.286Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7213,7 +7232,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 2,
-    "totalRuns": 197,
+    "totalRuns": 247,
     "lastModified": "2026-11-19T16:19:59.240Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7403,7 +7422,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 6,
-    "totalRuns": 184,
+    "totalRuns": 205,
     "lastModified": "2026-11-19T16:19:58.705Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7573,8 +7592,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 4,
-    "totalRuns": 49,
+    "totalUsers": 5,
+    "totalRuns": 50,
     "lastModified": "2026-11-19T16:19:58.102Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7611,8 +7630,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 1,
-    "totalRuns": 31,
+    "totalUsers": 2,
+    "totalRuns": 32,
     "lastModified": "2026-11-19T16:19:57.866Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7631,7 +7650,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 4,
-    "totalRuns": 111,
+    "totalRuns": 113,
     "lastModified": "2026-11-19T16:19:57.862Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7668,8 +7687,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 83,
+    "totalUsers": 1,
+    "totalRuns": 85,
     "lastModified": "2026-11-19T16:19:57.855Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7687,8 +7706,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 39,
+    "totalUsers": 3,
+    "totalRuns": 40,
     "lastModified": "2026-11-19T16:19:57.776Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7744,8 +7763,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 59,
+    "totalUsers": 1,
+    "totalRuns": 60,
     "lastModified": "2026-11-19T16:19:57.633Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7802,7 +7821,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 6,
-    "totalRuns": 95,
+    "totalRuns": 96,
     "lastModified": "2026-11-19T16:19:57.451Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7915,8 +7934,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 5,
-    "totalRuns": 91,
+    "totalUsers": 6,
+    "totalRuns": 92,
     "lastModified": "2026-11-19T16:19:56.887Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -7953,8 +7972,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 6,
-    "totalRuns": 267,
+    "totalUsers": 7,
+    "totalRuns": 276,
     "lastModified": "2026-11-19T16:19:56.571Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -8048,8 +8067,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 10,
-    "totalRuns": 81,
+    "totalUsers": 12,
+    "totalRuns": 88,
     "lastModified": "2026-11-19T16:19:55.868Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -8105,8 +8124,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 6,
-    "totalRuns": 130,
+    "totalUsers": 7,
+    "totalRuns": 131,
     "lastModified": "2026-11-19T16:19:55.665Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -8124,8 +8143,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 6,
-    "totalRuns": 115,
+    "totalUsers": 7,
+    "totalRuns": 121,
     "lastModified": "2026-11-19T16:19:55.605Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -8162,8 +8181,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 11,
-    "totalRuns": 707,
+    "totalUsers": 13,
+    "totalRuns": 715,
     "lastModified": "2026-11-19T16:19:55.080Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -8182,7 +8201,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 14,
-    "totalRuns": 232,
+    "totalRuns": 234,
     "lastModified": "2026-11-19T16:19:54.469Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -8200,8 +8219,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 18,
-    "totalRuns": 293,
+    "totalUsers": 21,
+    "totalRuns": 316,
     "lastModified": "2026-11-19T16:19:53.971Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -8219,8 +8238,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 43,
+    "totalUsers": 3,
+    "totalRuns": 47,
     "lastModified": "2026-11-19T16:19:53.142Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -8315,27 +8334,8 @@
       "pricePerUnit": null
     },
     "totalUsers": 15,
-    "totalRuns": 398,
+    "totalRuns": 405,
     "lastModified": "2026-11-10T10:21:11.210Z",
-    "rating": 0,
-    "hasDeepDive": false,
-    "deepDiveUrl": ""
-  },
-  {
-    "title": "Pinterest Scraper [💰$1/1K] | Pins | Search | Comments | Leads",
-    "slug": "pinterest-scraper",
-    "url": "https://apify.com/ahmed_jasarevic/pinterest-scraper",
-    "description": "The cheapest Pinterest scraper on Apify - $1 per 1,000 pins (31% below the next competitor). Extract pins, search results, boards, and profiles with engagement stats, follower counts, comments, and HD image URLs. No API key, no login. Scrape boards, profiles & searches; export JSON/CSV or webhooks.",
-    "imageUrl": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/dtR7qnTbQrNiSCmj7-actor-G74sOP9OBq8Pmp53g-3Zy13ZLZ3e-Pinterest-logo.png",
-    "category": "seo_tools",
-    "displayCategory": "Social Media",
-    "pricing": {
-      "model": "pay-per-event",
-      "pricePerUnit": null
-    },
-    "totalUsers": 6,
-    "totalRuns": 373,
-    "lastModified": "2026-11-03T12:42:06.498Z",
     "rating": 0,
     "hasDeepDive": false,
     "deepDiveUrl": ""
@@ -8713,8 +8713,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 110,
+    "totalUsers": 3,
+    "totalRuns": 111,
     "lastModified": "2026-10-25T12:37:56.034Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -8922,8 +8922,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 2,
-    "totalRuns": 107,
+    "totalUsers": 3,
+    "totalRuns": 108,
     "lastModified": "2026-10-25T10:45:35.491Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -9075,7 +9075,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 3,
-    "totalRuns": 185,
+    "totalRuns": 214,
     "lastModified": "2026-10-25T10:06:46.515Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -9188,8 +9188,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 3,
-    "totalRuns": 118,
+    "totalUsers": 4,
+    "totalRuns": 119,
     "lastModified": "2026-10-25T09:29:19.208Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -9246,7 +9246,7 @@
       "pricePerUnit": null
     },
     "totalUsers": 1,
-    "totalRuns": 378,
+    "totalRuns": 406,
     "lastModified": "2026-10-24T15:44:12.621Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -9264,8 +9264,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 8,
-    "totalRuns": 191,
+    "totalUsers": 10,
+    "totalRuns": 197,
     "lastModified": "2026-10-24T15:37:00.377Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -9378,8 +9378,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 28,
-    "totalRuns": 247,
+    "totalUsers": 29,
+    "totalRuns": 248,
     "lastModified": "2026-10-23T10:39:20.867Z",
     "rating": 0,
     "hasDeepDive": false,
@@ -9435,8 +9435,8 @@
       "model": "pay-per-event",
       "pricePerUnit": null
     },
-    "totalUsers": 14,
-    "totalRuns": 393,
+    "totalUsers": 15,
+    "totalRuns": 394,
     "lastModified": "2026-10-22T16:02:29.025Z",
     "rating": 0,
     "hasDeepDive": false,
